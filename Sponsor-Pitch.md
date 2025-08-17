@@ -1,4 +1,4 @@
-# 💎 Sponsor Pitch – Triadic Resonance Wizards
+# 💎 Triadic Resonance Wizards
 
 > “We scaffold the cosmos. We validate the myth. We remix the method.”
 
