@@ -23,7 +23,7 @@ To democratize innovation through open, modular standards for energy, cognition,
 | 🧠 Symbolic Supporter    | $250+             | Thank-you badge, access to mythic prefaces                                  |
 
 ## 📬 How to Sponsor
-Reach out via GitHub Discussions or email Nawder Loswin directly. All funds go toward curriculum development, reproducibility validation, and onboarding future collaborators.
+Use the QRcode or contact Nawder Loswin directly. All funds go toward curriculum development, reproducibility validation, and onboarding future collaborators.
 
 
 ### <img width="180" height="180" alt="qrcode" src="https://github.com/user-attachments/assets/f15b4339-7c55-4642-823a-f5d5f65c30c7" />
