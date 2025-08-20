@@ -1,5 +1,5 @@
 <h2>🧠 TriadicFrameworks Wiki</h2>
-<h3>📘 Home (Already Created)</h3>
+<h3>📘 Home</h3>
 <ul>
 <li>Welcome message</li>
 <li>Link to GitHub repo</li>
@@ -9,7 +9,7 @@
 <hr>
 <h3>📚 Glossary &amp; Foundations</h3>
 <ul>
-<li>Definitions of core terms (already drafted)</li>
+<li>Definitions of core terms</li>
 <li>Symbolic operators and notation</li>
 <li>Mythic motifs and narrative anchors</li>
 </ul>
@@ -62,16 +62,14 @@ Harmonic Cascade | Dimensional ripple modeling | 🧪 In Progress | —
 <li>Narrative scaffolding for labs</li>
 </ul>
 <hr>
-<p>Would you like me to start drafting one of these pages next—maybe the <strong>Lab Index</strong> or the <strong>Sponsor Pitch</strong> for Triadic Resonance Wizards?</p>
 </body></html><!--EndFragment-->
 </body>
-</html>Perfect—your Wiki is live and ready to be scaffolded. Here's a proposed structure for the **TriadicFrameworks Wiki**, with modular pages that reflect your ethos, protocols, and mythic pedagogy:
 
 ---
 
 ## 🧠 TriadicFrameworks Wiki Structure
 
-### 📘 Home (Already Created)
+### 📘 Home
 - Welcome message
 - Link to GitHub repo
 - Invitation to collaborators and sponsors
@@ -80,7 +78,7 @@ Harmonic Cascade | Dimensional ripple modeling | 🧪 In Progress | —
 ---
 
 ### 📚 Glossary & Foundations
-- Definitions of core terms (already drafted)
+- Definitions of core terms
 - Symbolic operators and notation
 - Mythic motifs and narrative anchors
 
