@@ -1,4 +1,4 @@
-<h2>🧠 TriadicFrameworks Wiki Structure</h2>
+<h2>🧠 TriadicFrameworks Wiki</h2>
 <h3>📘 Home (Already Created)</h3>
 <ul>
 <li>Welcome message</li>
