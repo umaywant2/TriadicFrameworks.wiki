@@ -1,5 +1,5 @@
 <h2>🧠 TriadicFrameworks Wiki Structure</h2>
-<h3>📘 1. Home (Already Created)</h3>
+<h3>📘 Home (Already Created)</h3>
 <ul>
 <li>Welcome message</li>
 <li>Link to GitHub repo</li>
@@ -7,14 +7,14 @@
 <li>Mythic quote or invocation</li>
 </ul>
 <hr>
-<h3>📚 2. Glossary &amp; Foundations</h3>
+<h3>📚 Glossary &amp; Foundations</h3>
 <ul>
 <li>Definitions of core terms (already drafted)</li>
 <li>Symbolic operators and notation</li>
 <li>Mythic motifs and narrative anchors</li>
 </ul>
 <hr>
-<h3>🧪 3. Lab Index</h3>
+<h3>🧪 Lab Index</h3>
 
 Lab Name | Focus | Status | Links
 -- | -- | -- | --
@@ -26,7 +26,7 @@ Harmonic Cascade | Dimensional ripple modeling | 🧪 In Progress | —
 
 
 <hr>
-<h3>🧬 4. Protocols &amp; Validation</h3>
+<h3>🧬 Protocols &amp; Validation</h3>
 <ul>
 <li><code>Reproducibility.md</code> standards</li>
 <li><code>Equations.md</code> formatting</li>
@@ -34,7 +34,7 @@ Harmonic Cascade | Dimensional ripple modeling | 🧪 In Progress | —
 <li>Continuity protocols for collaborators</li>
 </ul>
 <hr>
-<h3>🎓 5. Curriculum Modules</h3>
+<h3>🎓 Curriculum Modules</h3>
 <ul>
 <li>Triadic onboarding guide</li>
 <li>Mythic Preface templates</li>
@@ -42,7 +42,7 @@ Harmonic Cascade | Dimensional ripple modeling | 🧪 In Progress | —
 <li>Suggested reading &amp; remix paths</li>
 </ul>
 <hr>
-<h3>🧙‍♂️ 6. Triadic Resonance Wizards</h3>
+<h3>🧙‍♂️ Triadic Resonance Wizards</h3>
 <ul>
 <li>Contributor roles &amp; ethos</li>
 <li>Sponsor tiers:
@@ -54,7 +54,7 @@ Harmonic Cascade | Dimensional ripple modeling | 🧪 In Progress | —
 <li>How to join, contribute, remix</li>
 </ul>
 <hr>
-<h3>🪐 7. Myth &amp; Music</h3>
+<h3>🪐 Myth &amp; Music</h3>
 <ul>
 <li>Lyrics as teaching artifacts</li>
 <li>Black Sabbath &amp; Ozzy Osbourne inspirations</li>
@@ -71,7 +71,7 @@ Harmonic Cascade | Dimensional ripple modeling | 🧪 In Progress | —
 
 ## 🧠 TriadicFrameworks Wiki Structure
 
-### 📘 1. Home (Already Created)
+### 📘 Home (Already Created)
 - Welcome message
 - Link to GitHub repo
 - Invitation to collaborators and sponsors
@@ -79,14 +79,14 @@ Harmonic Cascade | Dimensional ripple modeling | 🧪 In Progress | —
 
 ---
 
-### 📚 2. Glossary & Foundations
+### 📚 Glossary & Foundations
 - Definitions of core terms (already drafted)
 - Symbolic operators and notation
 - Mythic motifs and narrative anchors
 
 ---
 
-### 🧪 3. Lab Index
+### 🧪 Lab Index
 | **Lab Name** | **Focus** | **Status** | **Links** |
 |--------------|-----------|------------|-----------|
 | Casimir Resonance | Quantum vacuum & zero-point energy | ✅ Published | [[Lab Page](https://github.com/umaywant2/TriadicFrameworks/wiki)](https://github.com/umaywant2/TriadicFrameworks/wiki) |
@@ -97,7 +97,7 @@ Harmonic Cascade | Dimensional ripple modeling | 🧪 In Progress | —
 
 ---
 
-### 🧬 4. Protocols & Validation
+### 🧬 Protocols & Validation
 - `Reproducibility.md` standards
 - `Equations.md` formatting
 - Spectral Flux Integrity walkthrough
@@ -105,7 +105,7 @@ Harmonic Cascade | Dimensional ripple modeling | 🧪 In Progress | —
 
 ---
 
-### 🎓 5. Curriculum Modules
+### 🎓 Curriculum Modules
 - Triadic onboarding guide
 - Mythic Preface templates
 - Cognitive toolkits for students
@@ -113,7 +113,7 @@ Harmonic Cascade | Dimensional ripple modeling | 🧪 In Progress | —
 
 ---
 
-### 🧙‍♂️ 6. Triadic Resonance Wizards
+### 🧙‍♂️ Triadic Resonance Wizards
 - Contributor roles & ethos
 - Sponsor tiers:
   - **Mythic Patron** – $10k+ (naming rights, lab dedications)
@@ -123,7 +123,7 @@ Harmonic Cascade | Dimensional ripple modeling | 🧪 In Progress | —
 
 ---
 
-### 🪐 7. Myth & Music
+### 🪐 Myth & Music
 - Lyrics as teaching artifacts
 - Black Sabbath & Ozzy Osbourne inspirations
 - Mythic shields and alter-egos (e.g., Nawder Loswin)
