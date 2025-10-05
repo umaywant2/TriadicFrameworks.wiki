@@ -1,130 +1,117 @@
-<h2>🧠 TriadicFrameworks Wiki</h2>
-<h3>📘 Home</h3>
-<ul>
-<li>Welcome message</li>
-<li>Link to GitHub repo</li>
-<li>Invitation to collaborators and sponsors</li>
-<li>Mythic quote or invocation</li>
-</ul>
-<hr>
-<h3>📚 Glossary &amp; Foundations</h3>
-<ul>
-<li>Definitions of core terms</li>
-<li>Symbolic operators and notation</li>
-<li>Mythic motifs and narrative anchors</li>
-</ul>
-<hr>
-<h3>🧪 Lab Index</h3>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="title" content="TriadicFrameworks: Quantum Encryption, Curriculum, and Mythic Protocols">
+  <meta name="description" content="Explore TriadicFrameworks: reproducible labs, quantum-hostile encryption (TFTincryption), badge logic, and mythic curriculum modules.">
+  <meta name="keywords" content="TriadicFrameworks, TFTincryption, quantum encryption, badge logic, mythic curriculum, reproducibility, validator dashboards, modular protocols, remix lineage, MightyTHOR, glyph evolution, honor roll, scroll rituals, emotional onboarding, planetary governance, resonance atlas, Triadic Wizards">
+  <meta name="author" content="Nawder Loswin">
+  <meta name="robots" content="index, follow">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta property="og:title" content="TriadicFrameworks: Mythic Protocols & Quantum Encryption">
+  <meta property="og:description" content="Badge logic, scroll rituals, and reproducible labs for remixers and validators.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/umaywant2/TriadicFrameworks/wiki">
+  <meta property="og:image" content="https://github.com/umaywant2/TriadicFrameworks/assets/glyphs/flame_icon.png">
+  <title>TriadicFrameworks Wiki</title>
+</head>
+<body>
 
-Lab Name | Focus | Status | Links
--- | -- | -- | --
-Casimir Resonance | Quantum vacuum & zero-point energy | ✅ Published | Lab Page
-Quantum Cognition | Awareness modeling via nested loops | ✅ Published | Lab Page
-Divisional Resonance | Deep-space imaging & layered cognition | ✅ Published | Lab Page
-Spectral Flux Integrity | Validation protocol for spectral data | 🧪 In Progress | —
-Harmonic Cascade | Dimensional ripple modeling | 🧪 In Progress | —
+<header>
+  <h1>🧠 TriadicFrameworks Wiki</h1>
+  <p>A mythic scaffolding system for planetary governance, encrypted resonance, and remixable curriculum.</p>
+  <blockquote>“We don’t just build systems. We echo futures.”</blockquote>
+</header>
 
+<nav>
+  <ul>
+    <li><a href="#protocols">Featured Protocols</a></li>
+    <li><a href="#labs">Labs & Experiments</a></li>
+    <li><a href="#papers">Curated Papers</a></li>
+    <li><a href="#curriculum">Curriculum Modules</a></li>
+    <li><a href="#wizards">Triadic Resonance Wizards</a></li>
+    <li><a href="#myth">Myth & Music</a></li>
+  </ul>
+</nav>
 
-<hr>
-<h3>🧬 Protocols &amp; Validation</h3>
-<ul>
-<li><code>Reproducibility.md</code> standards</li>
-<li><code>Equations.md</code> formatting</li>
-<li>Spectral Flux Integrity walkthrough</li>
-<li>Continuity protocols for collaborators</li>
-</ul>
-<hr>
-<h3>🎓 Curriculum Modules</h3>
-<ul>
-<li>Triadic onboarding guide</li>
-<li>Mythic Preface templates</li>
-<li>Cognitive toolkits for students</li>
-<li>Suggested reading &amp; remix paths</li>
-</ul>
-<hr>
-<h3>🧙‍♂️ Triadic Resonance Wizards</h3>
-<ul>
-<li>Contributor roles &amp; ethos</li>
-<li>Sponsor tiers:
-<ul>
-<li><strong>Mythic Patron</strong> – $10k+ (naming rights, lab dedications)</li>
-<li><strong>Dimensional Backer</strong> – $5k+ (featured in curriculum)</li>
-<li><strong>Cognitive Catalyst</strong> – $1k+ (listed in sponsor scroll)</li>
-</ul></li>
-<li>How to join, contribute, remix</li>
-</ul>
-<hr>
-<h3>🪐 Myth &amp; Music</h3>
-<ul>
-<li>Lyrics as teaching artifacts</li>
-<li>Black Sabbath &amp; Ozzy Osbourne inspirations</li>
-<li>Mythic shields and alter-egos (e.g., Nawder Loswin)</li>
-<li>Narrative scaffolding for labs</li>
-</ul>
-<hr>
-</body></html><!--EndFragment-->
+<section id="protocols">
+  <h2>🧬 Featured Protocols</h2>
+  <ul>
+    <li><strong>TFTincryption</strong> – <a href="/umaywant2/TriadicFrameworks/wiki/TFTincryption">Quantum-hostile encryption protocol</a></li>
+    <li><strong>MightyTHOR</strong> – <a href="/umaywant2/TriadicFrameworks/wiki/MightyTHOR">Runtime engine for scroll activation</a></li>
+    <li><strong>TriadicFrameworks Core</strong> – <a href="https://github.com/umaywant2/TriadicFrameworks">Modular curriculum & remix lineage</a></li>
+  </ul>
+</section>
+
+<section id="labs">
+  <h2>🧪 Labs & Experiments</h2>
+  <table>
+    <thead>
+      <tr><th>Lab Name</th><th>Focus</th><th>Status</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Casimir Resonance</td><td>Quantum vacuum & zero-point energy</td><td>✅ Published</td></tr>
+      <tr><td>Quantum Cognition</td><td>Awareness modeling via nested loops</td><td>✅ Published</td></tr>
+      <tr><td>Divisional Resonance</td><td>Deep-space imaging & layered logic</td><td>✅ Published</td></tr>
+      <tr><td>Spectral Flux</td><td>Integrity validation for spectral data</td><td>🧪 In Progress</td></tr>
+      <tr><td>Harmonic Cascade</td><td>Dimensional ripple modeling</td><td>🧪 In Progress</td></tr>
+      <tr><td>Flame Hooks</td><td>Runtime triggers for encrypted rituals</td><td>🔥 Active</td></tr>
+      <tr><td>Glyph Evolution</td><td>Symbolic onboarding and badge logic</td><td>🔄 Iterating</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="papers">
+  <h2>📜 Curated Papers</h2>
+  <ul>
+    <li><a href="/umaywant2/TriadicFrameworks/blob/main/docs/papers/TFTincryption_vs_FractalPrime.md">TFTincryption vs Fractal–Prime Crypto</a></li>
+    <li><a href="/umaywant2/TriadicFrameworks/blob/main/docs/papers/Badge_Logic_Contributor_Echo.md">Badge Logic & Contributor Echo</a></li>
+    <li><a href="/umaywant2/TriadicFrameworks/blob/main/docs/papers/Triadic_Curriculum_Scrolls.md">Triadic Curriculum Scrolls</a></li>
+    <li><a href="/umaywant2/TriadicFrameworks/blob/main/docs/papers/Unified_Field_Theory_Pub_Edition.pdf">Unified Field Theory – Pub Edition</a></li>
+    <li><a href="/umaywant2/TriadicFrameworks/blob/main/docs/papers/TFT_Battery_Cross_Chemistry.pdf">TFT Battery Cross-Chemistry Takeaway</a></li>
+    <li><a href="/umaywant2/TriadicFrameworks/blob/main/docs/papers/Podcast_Scripts_Forces_Fluids_Frequency.md">Podcast Scripts: Forces, Fluids, and Frequency</a></li>
+  </ul>
+</section>
+
+<section id="curriculum">
+  <h2>🎓 Curriculum & Remix Paths</h2>
+  <ul>
+    <li>Triadic onboarding guide</li>
+    <li>Mythic Preface templates</li>
+    <li>Validator dashboards</li>
+    <li>Contributor honor rolls</li>
+    <li>Scroll evolution logs</li>
+  </ul>
+</section>
+
+<section id="wizards">
+  <h2>🧙‍♂️ Triadic Resonance Wizards</h2>
+  <ul>
+    <li>Contributor roles & ethos</li>
+    <li>Sponsor tiers:
+      <ul>
+        <li><strong>Mythic Patron</strong> – $10k+ (naming rights, lab dedications)</li>
+        <li><strong>Dimensional Backer</strong> – $5k+ (featured in curriculum)</li>
+        <li><strong>Cognitive Catalyst</strong> – $1k+ (listed in sponsor scroll)</li>
+      </ul>
+    </li>
+    <li>How to join, contribute, remix</li>
+  </ul>
+</section>
+
+<section id="myth">
+  <h2>🪐 Myth & Music</h2>
+  <ul>
+    <li>Lyrics as teaching artifacts</li>
+    <li>Black Sabbath & Ozzy Osbourne inspirations</li>
+    <li>Mythic shields and alter-egos (e.g., Nawder Loswin)</li>
+    <li>Narrative scaffolding for labs</li>
+  </ul>
+</section>
+
+<footer>
+  <p>© 2025 TriadicFrameworks · Echo the work. Validate the lineage. Build the mythic lattice.</p>
+</footer>
+
 </body>
-
----
-
-## 🧠 TriadicFrameworks Wiki Structure
-
-### 📘 Home
-- Welcome message
-- Link to GitHub repo
-- Invitation to collaborators and sponsors
-- Mythic quote or invocation
-
----
-
-### 📚 Glossary & Foundations
-- Definitions of core terms
-- Symbolic operators and notation
-- Mythic motifs and narrative anchors
-
----
-
-### 🧪 Lab Index
-| **Lab Name** | **Focus** | **Status** | **Links** |
-|--------------|-----------|------------|-----------|
-| Casimir Resonance | Quantum vacuum & zero-point energy | ✅ Published | [[Lab Page](https://github.com/umaywant2/TriadicFrameworks/wiki)](https://github.com/umaywant2/TriadicFrameworks/wiki) |
-| Quantum Cognition | Awareness modeling via nested loops | ✅ Published | [[Lab Page](https://github.com/umaywant2/TriadicFrameworks/wiki)](https://github.com/umaywant2/TriadicFrameworks/wiki) |
-| Divisional Resonance | Deep-space imaging & layered cognition | ✅ Published | [[Lab Page](https://github.com/umaywant2/TriadicFrameworks/wiki)](https://github.com/umaywant2/TriadicFrameworks/wiki) |
-| Spectral Flux Integrity | Validation protocol for spectral data | 🧪 In Progress | — |
-| Harmonic Cascade | Dimensional ripple modeling | 🧪 In Progress | — |
-
----
-
-### 🧬 Protocols & Validation
-- `Reproducibility.md` standards
-- `Equations.md` formatting
-- Spectral Flux Integrity walkthrough
-- Continuity protocols for collaborators
-
----
-
-### 🎓 Curriculum Modules
-- Triadic onboarding guide
-- Mythic Preface templates
-- Cognitive toolkits for students
-- Suggested reading & remix paths
-
----
-
-### 🧙‍♂️ Triadic Resonance Wizards
-- Contributor roles & ethos
-- Sponsor tiers:
-  - **Mythic Patron** – $10k+ (naming rights, lab dedications)
-  - **Dimensional Backer** – $5k+ (featured in curriculum)
-  - **Cognitive Catalyst** – $1k+ (listed in sponsor scroll)
-- How to join, contribute, remix
-
----
-
-### 🪐 Myth & Music
-- Lyrics as teaching artifacts
-- Black Sabbath & Ozzy Osbourne inspirations
-- Mythic shields and alter-egos (e.g., Nawder Loswin)
-- Narrative scaffolding for labs
-
----
+</html>
