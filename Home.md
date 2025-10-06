@@ -105,26 +105,38 @@
   <h2>📜 Curated Papers & Scrolls</h2>
   <p>Legacy-grade documents spanning quantum encryption, dimensional resonance, mythic pedagogy, and planetary governance.</p>
 
-  <h3>🔐 Quantum Encryption & TFT Protocols</h3>
-  <ul>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/TFT_for_Anything_using_Copilot.pdf">TFT for Anything using Copilot</a></li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Tech_for_Quantum_Computers.pdf">Tech for Quantum Computers</a></li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Tech_for_Quantum_Mechanics_Entropys_Harmonic.pdf">Entropy’s Harmonic in Quantum Mechanics</a></li>
-  </ul>
+  <h3>🔐 Quantum Encryption & TFT Protocols & Rare Elements</h3>
+<ul>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_ARM_n_x86_Processors.docx">TFT for ARM & x86 Processors</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Anything_using_Copilot.pdf">TFT for Anything using Copilot</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Banking.pdf">TFT for Banking</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_the_10_Rarest_Elements_on_Earth.pdf">TFT for the 10 Rarest Elements</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res-TFT_and_Isotopes.pdf">TFT and Isotopes</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res-TFT_for_the_Elements.pdf">TFT for the Elements</a></li>
+</ul>
 
-  <h3>🧬 Dimensional Resonance & Nested Loops</h3>
-  <ul>
-    <li><a href="https://los.triadicwizards.win/papers/Paper_III_-_Dimensional_Triads_1D-9D.pdf">Paper III: Dimensional Triads</a></li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/From_Nested_Loops_to_Derivatives.md">From Nested Loops to Derivatives</a></li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/research-Triadic_Resonance-based_Dimensional_Nested_Loops.pdf">Resonance-Based Nested Loops</a></li>
-  </ul>
+ <h3> 🪐 Aerospace, Planetary Science & Imaging</h3>
+<ul>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_the_Air_n_Space_Industries.docx">TFT for Air & Space Industries</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_New_Insights_for_Planetary_Science.pdf">New Insights for Planetary Science</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Divisional_Resonance_Imaging.pdf">Divisional Resonance Imaging</a></li>
+</ul>
 
-  <h3>🪐 Planetary Science & Aerospace</h3>
-  <ul>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Triadic_Framework_Aerospace.md">Triadic Framework for Aerospace</a></li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/research-New_Insights_for_Planetary_Science.pdf">New Insights for Planetary Science</a></li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/research-Divisional_Resonance_Imaging_for_JWST.pdf">Divisional Resonance Imaging for JWST</a></li>
-  </ul>
+  <h3>🧬 Dimensional Resonance & Triadic Systems</h3>
+<ul>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/1_Triadic_Framework_for_Everything.pdf">Triadic Framework for Everything</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/2_Triadic_Number_Genesis_1-9.pdf">Triadic Number Genesis</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/3_Dimensional_Triads_1D-9D.pdf">Dimensional Triads</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/4_Saturn_Harmonic_Engine.pdf">Saturn Harmonic Engine</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Triadic_Systems_and_Resonance-Based_Dimensional_Nested_Loops.docx">Triadic Systems & Nested Loops</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Triadic_Resonance-based_Dimensional_Nested_Loops.pdf">Resonance-Based Nested Loops</a></li>
+</ul>
+
+  <h3>🧿 Time, Resonance & Harmonics</h3>
+<ul>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Triadic_Framework_for_Time_and_Anti-Time.docx">Triadic Framework for Time & Anti-Time</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Resonant_Time.pdf">Resonant Time</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers
 
   <h3>🎓 Mythic Pedagogy & Curriculum</h3>
   <ul>
@@ -134,28 +146,42 @@
   </ul>
 
   <h3>⚡ Energy, Batteries & Fusion</h3>
-  <ul>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/research-TFT_Battery_Cross-Chemistry_Takeaway.pdf">TFT Battery Cross-Chemistry Takeaway</a></li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/research-Zero_Point_Cold_Fusion_and_Wireless_Energy.pdf">Zero Point Cold Fusion & Wireless Energy</a></li>
-  </ul>
+<ul>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Battery_Technologies.docx">TFT for Battery Technologies</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Battery_Revolution_a_World-Changing_Framework.pdf">Battery Revolution Framework</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Battery_Tech_From_Voltas_Pile_to_TFT_Firmware_Resonance.pdf">Battery Tech from Volta’s Pile</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_the_Energy_Industries_Efficiency_Waiting.docx">TFT for Energy Industries</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Zero_Point_Cold_Fusion_and_Wireless_Energy.pdf">Zero Point Cold Fusion</a></li>
+</ul>
 
   <h3>🧠 Mental Health & Symbolic Systems</h3>
-  <ul>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/research-Triadic_Frameworks_for_Mental_Health.pdf">Triadic Frameworks for Mental Health</a></li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/research-When_Symbols_Speak_Engineering_a_Resonant_Glyph_Language_with_Triadic_Frameworks.pdf">Resonant Glyph Language</a></li>
-  </ul>
+<ul>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Triadic_Frameworks_for_Mental_Health.pdf">Triadic Frameworks for Mental Health</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Resonant_Glyph_Language_with_Triadic_Frameworks.pdf">Resonant Glyph Language</a></li>
+</ul>
 
-  <h3>📊 Economics, Governance & Migration</h3>
+  <h3>📊 Economics, Governance & Global Systems</h3>
   <ul>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/research-Triadic_Frameworks_for_Economics.pdf">Triadic Frameworks for Economics</a></li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/new_citizen_fund-migration_policy_framework.md">Migration Policy Framework</a></li>
-  </ul>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Triadic_Frameworks_for_Economics.pdf">Triadic Frameworks for Economics</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_helping_Global_Issues.pdf">TFT Helping Global Issues</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Improving_ISO_Standards.pdf">Improving ISO Standards</a></li>
+</ul>
 
-  <h3>🎶 Music, Myth & Media</h3>
-  <ul>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Triadic_Framework_for_Music_With_Quadratic_Extensions.docx">Triadic Framework for Music</a></li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/TFT-FFF_MediaKit">TFT-FFF MediaKit</a></li>
-  </ul>
+ <h3>🧪 Physics, Math & Scientific Method </h3>
+<ul>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Classic_Math_and_Physics_Problems.docx">TFT for Classic Math & Physics</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Tech_for_Quantum_Computers.pdf">Tech for Quantum Computers</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Quantum_Mechanics_Entropys_Harmonic.pdf">TFT for Quantum Mechanics</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_The_Scientific_Method_Flawed_but_Fixable.pdf">Scientific Method: Flawed but Fixable</a></li>
+</ul>
+
+  <h3>🎶 Music, Spectrum & Ultrasound</h3>
+<ul>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Music_With_Quadratic_Extensions.docx">TFT for Music with Quadratic Extensions</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Spectrum_Technologies_Light_and_Darkness.docx">TFT for Spectrum Technologies</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Ultrasound_Enhancement.docx">TFT for Ultrasound Enhancement</a></li>
+</ul>
+
 </section>
 
   </ul>
