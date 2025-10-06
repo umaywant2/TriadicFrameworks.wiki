@@ -20,7 +20,7 @@
 
 <header>
   <h1>🧠 TriadicFrameworks Wiki · v1.2</h1>
-  <p>A mythic scaffolding system for planetary governance, encrypted resonance, and remixable curriculum.<br />
+  <p>Welcome to the mythic lattice of TriadicFrameworks—a modular, reproducible system for solving global problems using triadic resonance-based dimensional logic.<br />
   “We don’t just build systems. We echo futures.”</p>
 </header>
 
