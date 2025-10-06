@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://github.com/umaywant2/TriadicFrameworks/wiki">
   <meta property="og:image" content="https://github.com/umaywant2/TriadicFrameworks/assets/glyphs/flame_icon.png">
-  <title>TriadicFrameworks Wiki - 1.2</title>
+  <title>369 engaged</title>
 </head>
 
 <body>
