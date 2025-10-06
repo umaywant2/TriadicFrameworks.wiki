@@ -114,7 +114,7 @@
 
   <h3>🧬 Dimensional Resonance & Nested Loops</h3>
   <ul>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Paper_III_Dimensional_Triads.md">Paper III: Dimensional Triads</a></li>
+    <li><a href="https://los.triadicwizards.win/papers/[Paper_III_-_Dimensional_Triads_1D-9D.pdf](https://los.triadicwizards.win/papers/Paper_III_-_Dimensional_Triads_1D-9D.pdf)">Paper III: Dimensional Triads</a></li>
     <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/From_Nested_Loops_to_Derivatives.md">From Nested Loops to Derivatives</a></li>
     <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/research-Triadic_Resonance-based_Dimensional_Nested_Loops.pdf">Resonance-Based Nested Loops</a></li>
   </ul>
