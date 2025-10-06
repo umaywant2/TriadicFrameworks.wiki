@@ -28,18 +28,23 @@
   <h2>🔹 Index</h2>
   <ul>
     <li><a href="#protocols">Protocols</a></li>
+    <li><a href="#tftincryptionelements">Quantum Encryption & TFT Protocols & Rare Elements</a></li>
+    <li><a href="#papers">Curated Papers</a></li>
+    <li><a href="#spectral">Spectral Flux Imaging</a></li>
     <li><a href="#labs">Labs & Experiments</a></li>
     <li><a href="#cloud">Cloud & Deployment</a></li>
     <li><a href="#badges">Badge Logic</a></li>
     <li><a href="#validators">Validators & Dashboards</a></li>
     <li><a href="#equations">Equations & Formal Logic</a></li>
     <li><a href="#honor">Honor Roll & Remix Lineage</a></li>
-    <li><a href="#papers">Curated Papers</a></li>
     <li><a href="#onboarding">Remixer Onboarding</a></li>
     <li><a href="#meta">Manifesto & Governance</a></li>
-    <li><a href="#tftincryptionelements">Quantum Encryption & TFT Protocols & Rare Elements</a></li>
-
-
+    <li><a href="#onboarding">Remixer Onboarding & Initiation</a></li>
+    <li><a href="#meta">Manifesto & Governance Logic</a></li>
+    <li><a href="#infrastructure">Mythic Infrastructure & Manifestation</a></li>
+    <li><a href="#media">Media, Podcast & Sonic Forces</a></li>
+    <li><a href="#cosmic">Cosmic Physics & Ghost Particles</a></li>
+    <li><a href="#safety">Safety, Dwellings & Solar Confinement</a></li>
   </ul>
 </nav>
 
