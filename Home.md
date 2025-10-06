@@ -41,8 +41,8 @@
 <section id="protocols">
   <h2>🧬 Featured Protocols</h2>
   <ul>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki/TFTincryption">TFTincryption</a> – Divide-by-zero logic, triadic resonance, badge evolution, and flame-grade encryption.</li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki/MightyTHOR">MightyTHOR</a> – Runtime engine for scroll activation, validator onboarding, and contributor echo logic.</li>
+    <li><a href="https://los.triadicwizards.win/_ideas/tftincryption.md">TFTincryption</a> – Divide-by-zero logic, triadic resonance, badge evolution, and flame-grade encryption.</li>
+    <li><a href="https://los.triadicwizards.win/papers/mightythor/MightyTHOR_Benchmark_Outline.md">MightyTHOR</a> – Runtime engine for scroll activation, validator onboarding, and contributor echo logic.</li>
     <li><a href="https://github.com/umaywant2/TriadicFrameworks">TriadicFrameworks Core</a> – Modular curriculum, validator dashboards, and remix lineage protocols.</li>
   </ul>
 </section>
