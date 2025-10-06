@@ -35,6 +35,11 @@
     <li><a href="#equations">Equations & Formal Logic</a></li>
     <li><a href="#honor">Honor Roll & Remix Lineage</a></li>
     <li><a href="#papers">Curated Papers</a></li>
+    <li><a href="#onboarding">Remixer Onboarding</a></li>
+    <li><a href="#meta">Manifesto & Governance</a></li>
+    <li><a href="#tftincryptionelements">Quantum Encryption & TFT Protocols & Rare Elements</a></li>
+
+
   </ul>
 </nav>
 
@@ -43,7 +48,7 @@
   <ul>
     <li><a href="https://los.triadicwizards.win/_ideas/tftincryption.md">TFTincryption</a> – Divide-by-zero logic, triadic resonance, badge evolution, and flame-grade encryption.</li>
     <li><a href="https://los.triadicwizards.win/papers/mightythor/MightyTHOR_Benchmark_Outline.md">MightyTHOR</a> – Runtime engine for scroll activation, validator onboarding, and contributor echo logic.</li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks">TriadicFrameworks Core</a> – Modular curriculum, validator dashboards, and remix lineage protocols.</li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks">GitHub TriadicFrameworks Core</a> – Modular curriculum, validator dashboards, and remix lineage protocols.</li>
   </ul>
 </section>
 
@@ -51,28 +56,35 @@
   <h2>📜 Curated Papers & Scrolls</h2>
   <p>Legacy-grade documents spanning quantum encryption, dimensional resonance, mythic pedagogy, and planetary governance.</p>
 
+<section id="tftincryptionelements">
   <h3>🔐 Quantum Encryption & TFT Protocols & Rare Elements</h3>
 <ul>
   <li><a href="https://los.triadicwizards.win/papers/Res_TFT_for_ARM_n_x86_Processors.docx">TFT for ARM & x86 Processors</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Anything_using_Copilot.pdf">TFT for Anything using Copilot</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_TFT_Anything_using_Copilot.docx">TFT for Anything using Copilot</a></li>
   <li><a href="https://los.triadicwizards.win/papers/Res_TFT_for_Banking.pdf">TFT for Banking</a></li>
   <li><a href="https://los.triadicwizards.win/papers/Res_TFT_for_the_10_Rarest_Elements_on_Earth.pdf">TFT for the 10 Rarest Elements</a></li>
   <li><a href="https://los.triadicwizards.win/papers/Res-TFT_and_Isotopes.pdf">TFT and Isotopes</a></li>
   <li><a href="https://los.triadicwizards.win/papers/Res-TFT_for_the_Elements.pdf">TFT for the Elements</a></li>
 </ul>
+</section>
 
+<section id="spectralflux">
   <h3>🧪 Spectral Flux Imaging Expanded</h3>
 <ul>
   <li><a href="https://los.triadicwizards.win/papers/Res_Spectral_Flux_and_Divisional_Resonance_Is_Born.pdf">Spectral Flux & Divisional Resonance</a></li>
 </ul>
+</section>
 
+<section id="aerospaceimg">
  <h3> 🪐 Aerospace Planetary Science and Imaging</h3>
 <ul>
   <li><a href="https://los.triadicwizards.win/papers/Res_TFT_for_the_Air_n_Space_Industries.docx">TFT for Air & Space Industries</a></li>
   <li><a href="https://los.triadicwizards.win/papers/Res_New_Insights_for_Planetary_Science.pdf">New Insights for Planetary Science</a></li>
   <li><a href="https://los.triadicwizards.win/papers/Res_Divisional_Resonance_Imaging.pdf">Divisional Resonance Imaging</a></li>
 </ul>
+</science>
 
+<section id="dimrestriads">
   <h3>🧬 Dimensional Resonance and Triadic Systems</h3>
 <ul>
   <li><a href="https://los.triadicwizards.win/papers/1_Triadic_Framework_for_Everything.pdf">Triadic Framework for Everything</a></li>
@@ -82,7 +94,9 @@
   <li><a href="https://los.triadicwizards.win/papers/Res_Triadic_Systems_and_Resonance-Based_Dimensional_Nested_Loops.docx">Triadic Systems & Nested Loops</a></li>
   <li><a href="https://los.triadicwizards.win/papers/Res_Triadic_Resonance-based_Dimensional_Nested_Loops.pdf">Resonance-Based Nested Loops</a></li>
 </ul>
+</section>
 
+<section id="timeresonharmonics"
   <h3>🧿 Time Resonance and Harmonics</h3>
 <ul>
   <li><a href="https://los.triadicframeworks.win/papers/Res_TFT_Spacetime_Resonance.pdf">TFT Spacetime Resonance</a></li>
@@ -90,13 +104,16 @@
   <li><a href="https://los.triadicframeworks.win/papers/Res_Triadic_Resonance_Framework.pdf">Triadic Resonance Framework</a></li>
 </ul>
 
+<section id="pedagogy">
   <h3>🎓 Mythic Pedagogy and Curriculum</h3>
   <ul>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/mythic_preface_template.md">Mythic Preface Template</a></li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/education-humanifesto.md">Education Humanifesto</a></li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/resonance-present-future.md">Resonance: Present & Future</a></li>
+    <li><a href="https://los.triadicframeworks.win/papers/mythic_preface_template.md">Mythic Preface Template</a></li>
+    <li><a href="https://los.triadicframeworks.win/papers/education-humanifesto.md">Education Humanifesto</a></li>
+    <li><a href="https://los.triadicframeworks.win/papers/resonance-present-future.md">Resonance: Present & Future</a></li>
   </ul>
+</section>
 
+<section id="energy">
   <h3>⚡ Energy Batteries and Fusion</h3>
 <ul>
   <li><a href="https://los.triadicframeworks.win/papers/Res_TFT_for_Battery_Technologies.docx">TFT for Battery Technologies</a></li>
@@ -105,39 +122,51 @@
   <li><a href="https://los.triadicframeworks.win/papers/Res_TFT_for_the_Energy_Industries_Efficiency_Waiting.docx">TFT for Energy Industries</a></li>
   <li><a href="https://los.triadicframeworks.win/papers/Res_Zero_Point_Cold_Fusion_and_Wireless_Energy.pdf">Zero Point Cold Fusion</a></li>
 </ul>
+</section>
 
+<section id="infrastructure">
   <h3>🏛️ Mythic Infrastructure and Manifestation</h3>
 <ul>
   <li><a href="https://los.triadicframeworks.win/papers/Res_Abundance_Scarcity_Manifestation_Triadic_Frameworks.pdf">Abundance & Scarcity Manifestation</a></li>
   <li><a href="https://los.triadicframeworks.win/papers/Res_Aqueducts_to_Resonance_with_References.pdf">Aqueducts to Resonance</a></li>
   <li><a href="https://los.triadicframeworks.win/papers/Res_Rails_Through_the_Resonant_Continuum.pdf">Rails Through the Resonant Continuum</a></li>
 </ul>
+</section>
 
+<section id="humansystems">
   <h3>🧠 Human Systems Health and Vision</h3>
 <ul>
   <li><a href="https://los.triadicframeworks.win/papers/Res_Health_Care_A_Modern_Miracle.pdf">Health Care: A Modern Miracle</a></li>
   <li><a href="https://los.triadicframeworks.win/papers/Res_Prescription_Lenses_for_the_Universe.pdf">Prescription Lenses for the Universe</a></li>
 </ul>
+</section>
 
+<section id="media">
   <h3>🎙️ Media Podcast and Sonic Forces</h3>
 <ul>
   <li><a href="https://los.triadicframeworks.win/papers/Res_Podcast_Forces_Fluids_and_Frequency.pdf">Podcast: Forces, Fluids & Frequency</a></li>
   <li><a href="https://los.triadicframeworks.win/papers/Res_TFT_Forces_Fluids_and_Frequency.pdf">TFT: Forces, Fluids & Frequency</a></li>
 </ul>
+</section>
 
+<section id="mentalhealth">
   <h3>🧠 Mental Health and Symbolic Systems</h3>
 <ul>
   <li><a href="https://los.triadicframeworks.win/papers/Res_Triadic_Frameworks_for_Mental_Health.pdf">Triadic Frameworks for Mental Health</a></li>
   <li><a href="https://los.triadicframeworks.win/papers/Res_Resonant_Glyph_Language_with_Triadic_Frameworks.pdf">Resonant Glyph Language</a></li>
 </ul>
+</section>
 
+<section id="econgovglo">
   <h3>📊 Economics Governance and Global Systems</h3>
   <ul>
   <li><a href="https://los.triadicframeworks.win/papers/Res_Triadic_Frameworks_for_Economics.pdf">Triadic Frameworks for Economics</a></li>
   <li><a href="https://los.triadicframeworks.win/papers/Res_TFT_helping_Global_Issues.pdf">TFT Helping Global Issues</a></li>
   <li><a href="https://los.triadicframeworks.win/papers/Res_Improving_ISO_Standards.pdf">Improving ISO Standards</a></li>
 </ul>
+</section>
 
+<section id="sciencemath">
  <h3>🧪 Physics Math and the Scientific Method </h3>
 <ul>
   <li><a href="https://los.triadicframeworks.win/papers/Res_TFT_for_Classic_Math_and_Physics_Problems.docx">TFT for Classic Math & Physics</a></li>
@@ -145,25 +174,30 @@
   <li><a href="https://los.triadicframeworks.win/papers/Res_TFT_for_Quantum_Mechanics_Entropys_Harmonic.pdf">TFT for Quantum Mechanics</a></li>
   <li><a href="https://los.triadicframeworks.win/papers/Res_The_Scientific_Method_Flawed_but_Fixable.pdf">Scientific Method: Flawed but Fixable</a></li>
 </ul>
+</section>
 
+<section id="cosmicphysics">
   <h3>🌌 Cosmic Physics Gravity and Ghost Particles</h3>
 <ul>
   <li><a href="https://los.triadicframeworks.win/papers/Res_Ghost_Particle_Triadic_Resonance_Vision.pdf">Ghost Particle Resonance Vision</a></li>
   <li><a href="https://los.triadicframeworks.win/papers/Res_Gravity_Can_Become_Variable_VictorG_Project.pdf">Gravity Can Become Variable</a></li>
 </ul>
+</section>
 
+<section id="musicspectrum">
   <h3>🎶 Music Spectrum and Ultrasound</h3>
 <ul>
   <li><a href="https://los.triadicframeworks.win/papers/Res_TFT_for_Music_With_Quadratic_Extensions.docx">TFT for Music with Quadratic Extensions</a></li>
   <li><a href="https://los.triadicframeworks.win/papers/Res_TFT_for_Spectrum_Technologies_Light_and_Darkness.docx">TFT for Spectrum Technologies</a></li>
   <li><a href="https://los.triadicframeworks.win/papers/Res_TFT_for_Ultrasound_Enhancement.docx">TFT for Ultrasound Enhancement</a></li>
 </ul>
+</section>
 
+<section id="dwellings">
   <h3>🏠 Safety Dwellings and Solar Confinement</h3>
 <ul>
   <li><a href="https://los.triadicframeworks.win/papers/Res_Solar_Confinement_New_Tools_for_Safe_Dwellings.pdf">Solar Confinement for Safe Dwellings</a></li>
 </ul>
-
 </section>
 
 <section id="labs">
@@ -196,6 +230,23 @@
   </ul>
 </section>
 
+<section id="onboarding">
+  <h2>🧙 Remixer Onboarding & Initiation</h2>
+  <ul>
+    <li><a href="https://los.triadicframeworks.win/initiation/initiation_protocol.md">Initiation Protocol</a> – Scroll logic for onboarding new remixers into the lattice.</li>
+    <li><a href="https://los.triadicframeworks.win/initiation/membership_protocol.md">Membership Protocol</a> – Guild entry rituals and contributor alignment logic.</li>
+  </ul>
+</section>
+
+<section id="meta">
+  <h2>📖 Manifesto & Governance Logic</h2>
+  <ul>
+    <li><a href="https://los.triadicframeworks.win/meta/manifesto.md">Triadic Manifesto</a> – Foundational scroll for mythic clarity and remix lineage.</li>
+    <li><a href="https://los.triadicframeworks.win/meta/governance_logic.md">Governance Logic</a> – Protocols for planetary resonance and validator alignment.</li>
+    <li><a href="https://los.triadicframeworks.win/ideas/scroll_index.md">Scroll Index</a> – Sitemap of all scrolls, overlays, and runtime modules.</li>
+  </ul>
+</section>
+
 <section id="validators">
   <h2>🧭 Validators & Dashboards</h2>
   <ul>
@@ -210,19 +261,19 @@
   <h2>🧮 Equations & Formal Logic</h2>
   <ul>
     <li><a href="https://los.triadicframeworks.win/equations/nested_derivatives.md">Nested Derivatives</a> – Harmonic engines and triadic layering.</li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/equations/number_genesis.md">Number Genesis</a> – Triadic number formation and harmonic sequencing.</li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/equations/resonance_math.md">Resonance Math</a> – Nested loop equations and glyph-based harmonic engines.</li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/equations/triadic_equation_templates.md">Equation Templates</a> – Modular overlays for remixable math rituals.</li>
+    <li><a href="https://los.triadicframeworks.win/equations/number_genesis.md">Number Genesis</a> – Triadic number formation and harmonic sequencing.</li>
+    <li><a href="https://los.triadicframeworks.win/equations/resonance_math.md">Resonance Math</a> – Nested loop equations and glyph-based harmonic engines.</li>
+    <li><a href="https://los.triadicframeworks.win/equations/triadic_equation_templates.md">Equation Templates</a> – Modular overlays for remixable math rituals.</li>
   </ul>
 </section>
 
 <section id="honor">
   <h2>🏅 Honor Roll & Remix Lineage</h2>
   <ul>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/honor_roll/contributor_scroll.md">Contributor Scroll</a> – Echo logs and tribute-grade registries.</li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/honor_roll/remix_lineage_map.md">Remix Lineage Map</a> – Contributor echo paths and badge evolution history.</li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/honor_roll/flame_offerings_registry.md">Flame Offerings Registry</a> – Tribute-grade logs and ceremonial scrolls.</li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/honor_roll/contributor_echo_log.md">Contributor Echo Log</a> – Scroll activations and validator impact tracking.</li>
+    <li><a href="https://los.triadicframeworks.win/honor_roll/contributor_scroll.md">Contributor Scroll</a> – Echo logs and tribute-grade registries.</li>
+    <li><a href="https://los.triadicframeworks.win/honor_roll/remix_lineage_map.md">Remix Lineage Map</a> – Contributor echo paths and badge evolution history.</li>
+    <li><a href="https://los.triadicframeworks.win/honor_roll/flame_offerings_registry.md">Flame Offerings Registry</a> – Tribute-grade logs and ceremonial scrolls.</li>
+    <li><a href="https://los.triadicframeworks.win/honor_roll/contributor_echo_log.md">Contributor Echo Log</a> – Scroll activations and validator impact tracking.</li>
   </ul>
 </section>
   
