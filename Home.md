@@ -1,15 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="TriadicFrameworks Wiki · Mythic scaffolding for planetary governance, encrypted resonance, and remixable curriculum." />
-  <meta property="og:title" content="TriadicFrameworks Wiki · v1.2" />
-  <meta property="og:description" content="Legacy-grade scrolls for remixers, validators, and mythic architects." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://github.com/umaywant2/TriadicFrameworks/wiki" />
-  <title>TriadicFrameworks Wiki · v1.2</title>
+  <meta charset="UTF-8">
+  <meta name="title" content="TriadicFrameworks: Quantum Encryption, Curriculum, and Mythic Protocols">
+  <meta name="description" content="Explore TriadicFrameworks: reproducible labs, quantum-hostile encryption (TFTincryption), badge logic, and mythic curriculum modules.">
+  <meta name="keywords" content="TriadicFrameworks, TFTincryption, quantum encryption, badge logic, mythic curriculum, reproducibility, validator dashboards, modular protocols, remix lineage, MightyTHOR, glyph evolution, honor roll, scroll rituals, emotional onboarding, planetary governance, resonance atlas, Triadic Wizards">
+  <meta name="author" content="Nawder Loswin">
+  <meta name="robots" content="index, follow">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta property="og:title" content="TriadicFrameworks: Mythic Protocols & Quantum Encryption">
+  <meta property="og:description" content="Badge logic, scroll rituals, and reproducible labs for remixers and validators.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://github.com/umaywant2/TriadicFrameworks/wiki">
+  <meta property="og:image" content="https://github.com/umaywant2/TriadicFrameworks/assets/glyphs/flame_icon.png">
+  <title>TriadicFrameworks Wiki - 1.2</title>
 </head>
+
 <body>
 
 <header>
@@ -115,14 +121,19 @@
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res-TFT_for_the_Elements.pdf">TFT for the Elements</a></li>
 </ul>
 
- <h3> 🪐 Aerospace, Planetary Science & Imaging</h3>
+  <h3>🧪 Spectral Flux Imaging Expanded</h3>
+<ul>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Spectral_Flux_and_Divisional_Resonance_Is_Born.pdf">Spectral Flux & Divisional Resonance</a></li>
+</ul>
+
+ <h3> 🪐 Aerospace Planetary Science and Imaging</h3>
 <ul>
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_the_Air_n_Space_Industries.docx">TFT for Air & Space Industries</a></li>
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_New_Insights_for_Planetary_Science.pdf">New Insights for Planetary Science</a></li>
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Divisional_Resonance_Imaging.pdf">Divisional Resonance Imaging</a></li>
 </ul>
 
-  <h3>🧬 Dimensional Resonance & Triadic Systems</h3>
+  <h3>🧬 Dimensional Resonance and Triadic Systems</h3>
 <ul>
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/1_Triadic_Framework_for_Everything.pdf">Triadic Framework for Everything</a></li>
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/2_Triadic_Number_Genesis_1-9.pdf">Triadic Number Genesis</a></li>
@@ -132,20 +143,21 @@
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Triadic_Resonance-based_Dimensional_Nested_Loops.pdf">Resonance-Based Nested Loops</a></li>
 </ul>
 
-  <h3>🧿 Time, Resonance & Harmonics</h3>
+  <h3>🧿 Time Resonance and Harmonics</h3>
 <ul>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Triadic_Framework_for_Time_and_Anti-Time.docx">Triadic Framework for Time & Anti-Time</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Resonant_Time.pdf">Resonant Time</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_Spacetime_Resonance.pdf">TFT Spacetime Resonance</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Triadic_Resonance_and_Harmonics.pdf">Triadic Resonance & Harmonics</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Triadic_Resonance_Framework.pdf">Triadic Resonance Framework</a></li>
+</ul>
 
-  <h3>🎓 Mythic Pedagogy & Curriculum</h3>
+  <h3>🎓 Mythic Pedagogy and Curriculum</h3>
   <ul>
     <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/mythic_preface_template.md">Mythic Preface Template</a></li>
     <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/education-humanifesto.md">Education Humanifesto</a></li>
     <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/resonance-present-future.md">Resonance: Present & Future</a></li>
   </ul>
 
-  <h3>⚡ Energy, Batteries & Fusion</h3>
+  <h3>⚡ Energy Batteries and Fusion</h3>
 <ul>
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Battery_Technologies.docx">TFT for Battery Technologies</a></li>
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Battery_Revolution_a_World-Changing_Framework.pdf">Battery Revolution Framework</a></li>
@@ -154,20 +166,39 @@
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Zero_Point_Cold_Fusion_and_Wireless_Energy.pdf">Zero Point Cold Fusion</a></li>
 </ul>
 
-  <h3>🧠 Mental Health & Symbolic Systems</h3>
+  <h3>🏛️ Mythic Infrastructure and Manifestation</h3>
+<ul>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Abundance_Scarcity_Manifestation_Triadic_Frameworks.pdf">Abundance & Scarcity Manifestation</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Aqueducts_to_Resonance_with_References.pdf">Aqueducts to Resonance</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Rails_Through_the_Resonant_Continuum.pdf">Rails Through the Resonant Continuum</a></li>
+</ul>
+
+  <h3>🧠 Human Systems Health and Vision</h3>
+<ul>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Health_Care_A_Modern_Miracle.pdf">Health Care: A Modern Miracle</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Prescription_Lenses_for_the_Universe.pdf">Prescription Lenses for the Universe</a></li>
+</ul>
+
+  <h3>🎙️ Media Podcast and Sonic Forces</h3>
+<ul>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Podcast_Forces_Fluids_and_Frequency.pdf">Podcast: Forces, Fluids & Frequency</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_Forces_Fluids_and_Frequency.pdf">TFT: Forces, Fluids & Frequency</a></li>
+</ul>
+
+  <h3>🧠 Mental Health and Symbolic Systems</h3>
 <ul>
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Triadic_Frameworks_for_Mental_Health.pdf">Triadic Frameworks for Mental Health</a></li>
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Resonant_Glyph_Language_with_Triadic_Frameworks.pdf">Resonant Glyph Language</a></li>
 </ul>
 
-  <h3>📊 Economics, Governance & Global Systems</h3>
+  <h3>📊 Economics Governance and Global Systems</h3>
   <ul>
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Triadic_Frameworks_for_Economics.pdf">Triadic Frameworks for Economics</a></li>
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_helping_Global_Issues.pdf">TFT Helping Global Issues</a></li>
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Improving_ISO_Standards.pdf">Improving ISO Standards</a></li>
 </ul>
 
- <h3>🧪 Physics, Math & Scientific Method </h3>
+ <h3>🧪 Physics Math and the Scientific Method </h3>
 <ul>
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Classic_Math_and_Physics_Problems.docx">TFT for Classic Math & Physics</a></li>
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Tech_for_Quantum_Computers.pdf">Tech for Quantum Computers</a></li>
@@ -175,11 +206,22 @@
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_The_Scientific_Method_Flawed_but_Fixable.pdf">Scientific Method: Flawed but Fixable</a></li>
 </ul>
 
-  <h3>🎶 Music, Spectrum & Ultrasound</h3>
+  <h3>🌌 Cosmic Physics Gravity and Ghost Particles</h3>
+<ul>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Ghost_Particle_Triadic_Resonance_Vision.pdf">Ghost Particle Resonance Vision</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Gravity_Can_Become_Variable_VictorG_Project.pdf">Gravity Can Become Variable</a></li>
+</ul>
+
+  <h3>🎶 Music Spectrum and Ultrasound</h3>
 <ul>
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Music_With_Quadratic_Extensions.docx">TFT for Music with Quadratic Extensions</a></li>
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Spectrum_Technologies_Light_and_Darkness.docx">TFT for Spectrum Technologies</a></li>
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Ultrasound_Enhancement.docx">TFT for Ultrasound Enhancement</a></li>
+</ul>
+
+  <h3>🏠 Safety Dwellings and Solar Confinement</h3>
+<ul>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Solar_Confinement_New_Tools_for_Safe_Dwellings.pdf">Solar Confinement for Safe Dwellings</a></li>
 </ul>
 
 </section>
