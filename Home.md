@@ -59,7 +59,7 @@
 <section id="protocols">
   <h2>🧬 Featured Protocols</h2>
   <ul>
-    <li><a href="https://los.triadicwizards.win/agent-shell/README.md">angent-shell</a> – The **agent‑shell** is the environment layer of the TFT 3‑Pack. It provides - **Core logic** - **Logic shells** - **Bots** - **Configs & daemons** </li>
+    <li><a href="https://los.triadicwizards.win/agent-shell/README.md">agent-shell</a> – The environment layer</li>
   <ul>
     <li><a href="https://los.triadicwizards.win/TFTincryption/README.md">TFTincryption</a> – Divide-by-zero logic, triadic resonance, badge evolution, and flame-grade encryption.</li>
     <li><a href="https://los.triadicwizards.win/MightyTHOR/README.md">MightyTHOR</a> – Runtime engine for scroll activation, validator onboarding, and contributor echo logic.</li>
