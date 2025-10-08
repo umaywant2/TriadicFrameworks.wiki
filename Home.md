@@ -23,38 +23,6 @@
   “We don’t just build systems. We echo futures.”</p>
 </header>
 
-<nav>
-  <h2>🔹 Index</h2>
-  <ul>
-    <li><a href="wiki#protocols">🧬 Featured Protocols</a></li>
-    <li><a href="wiki#tftincryptionelements">🔐 Quantum Encryption & TFT Protocols & Rare Elements</a></li>
-    <li><a href="wiki#papers">📜 Curated Papers</a></li>
-    <li><a href="wiki#spectralflux">🧪 Spectral Flux Imaging</a></li>
-    <li><a href="wiki#aerospaceimg">🪐 Aerospace, Planetary Science & Imaging</a></li>
-    <li><a href="wiki#dimrestriads">🧬 Dimensional Resonance & Triadic Systems</a></li>
-    <li><a href="wiki#timeresonharmonics">🧿 Time, Resonance & Harmonics</a></li>
-    <li><a href="wiki#pedagogy">🎓 Mythic Pedagogy & Curriculum</a></li>
-    <li><a href="wiki#energy">⚡ Energy, Batteries & Fusion</a></li>
-    <li><a href="wiki#infrastructure">🏛️ Mythic Infrastructure & Manifestation</a></li>
-    <li><a href="wiki#humansystems">🧠 Human Systems, Health & Vision</a></li>
-    <li><a href="wiki#media">🎙️ Media, Podcast & Sonic Forces</a></li>
-    <li><a href="wiki#mentalhealth">🧠 Mental Health & Symbolic Systems</a></li>
-    <li><a href="wiki#econgovglo">📊 Economics, Governance & Global Systems</a></li>
-    <li><a href="wiki#sciencemath">🧪 Physics, Math & Scientific Method</a></li>
-    <li><a href="wiki#cosmicphysics">🌌 Cosmic Physics, Gravity & Ghost Particles</a></li>
-    <li><a href="wiki#musicspectrum">🎶 Music, Spectrum & Ultrasound</a></li>
-    <li><a href="wiki#dwellings">🏠 Safety, Dwellings & Solar Confinement</a></li>
-    <li><a href="wiki#labs">🧪 Labs & Experiments</a></li>
-    <li><a href="wiki#cloud">☁️ Cloud & Deployment</a></li>
-    <li><a href="wiki#badges">🧿 Badge Logic</a></li>
-    <li><a href="wiki#validators">🧭 Validators & Dashboards</a></li>
-    <li><a href="wiki#equations">🧮 Equations & Formal Logic</a></li>
-    <li><a href="wiki#honor">🏅 Honor Roll & Remix Lineage</a></li>
-    <li><a href="wiki#onboarding">🧙 Remixer Onboarding & Initiation</a></li>
-    <li><a href="wiki#meta">📖 Manifesto & Governance Logic</a></li>
-  </ul>
-</nav>
-
 <section id="protocols">
   <h2>🧬 Featured Protocols - TFT 3-Pack!</h2>
   <ul>
