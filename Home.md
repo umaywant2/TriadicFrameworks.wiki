@@ -24,13 +24,21 @@
 </header>
 
 <section id="protocols">
-  <h2>🧬 Featured Protocols - TFT 3-Pack!</h2>
-  <ul>
-    <li>1) <a href="https://los.triadicwizards.win/agent-shell/README.md">agent_shell</a> – The environment layer</li>
-    <li>2) <a href="https://los.triadicwizards.win/TFTincryption/README.md">TFTincryption</a> – Divide-by-zero logic, triadic resonance, badge evolution, and flame-grade encryption.</li>
-    <li>3) <a href="https://los.triadicwizards.win/MightyTHOR/README.md">MightyTHOR</a> – Runtime engine for scroll activation, validator onboarding, and contributor echo logic.</li>
-    <li>GitHub <a href="https://github.com/umaywant2/TriadicFrameworks">TriadicFrameworks Core</a> – Modular curriculum, validator dashboards, and remix lineage protocols.</li>
-  </ul>
+## 🧬 Featured Protocols
+
+### TFT 3‑Pack
+The **TFT 3‑Pack** is the core triadic lattice of TriadicFrameworks:
+
+- **Agent‑Shell** → Environment layer for core logic, bots, and resonance tools  
+- **TFTincryption** → Protocol layer for divide‑by‑zero logic, badge evolution, and flame‑grade encryption  
+- **MightyTHOR** → Orchestration layer for runtime activation, validator onboarding, and contributor echo logic  
+
+Together, these three layers form the **TFT 3‑Pack** — a modular, remixable engine for resonance‑based computation and governance.
+
+---
+
+### Core Framework
+- **TriadicFrameworks Core** → Modular curriculum, validator dashboards, and remix lineage protocols
 </section>
 
 <section id="papers">
