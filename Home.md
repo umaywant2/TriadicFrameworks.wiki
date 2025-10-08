@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://github.com/umaywant2/TriadicFrameworks/wiki">
   <meta property="og:image" content="https://github.com/umaywant2/TriadicFrameworks/assets/glyphs/flame_icon.png">
-  <h1>👨‍🔬 TriadicFrameworks Wiki · v1.3</h1>
+  <h1>👨‍🔬 TriadicFrameworks Wiki · v1.4</h1>
 </head>
 
 <body>
