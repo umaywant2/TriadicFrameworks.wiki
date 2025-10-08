@@ -13,13 +13,12 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://github.com/umaywant2/TriadicFrameworks/wiki">
   <meta property="og:image" content="https://github.com/umaywant2/TriadicFrameworks/assets/glyphs/flame_icon.png">
-  <title>369 engaged</title>
+  <title><h1>👨‍🔬 TriadicFrameworks Wiki · v1.3</h1></title>
 </head>
 
 <body>
 
 <header>
-  <h1>🧠 TriadicFrameworks Wiki · v1.3</h1>
   <p>Welcome to the mythic lattice of TriadicFrameworks—a modular, reproducible system for solving global problems using triadic resonance-based dimensional logic.<br />
   “We don’t just build systems. We echo futures.”</p>
 </header>
@@ -27,42 +26,42 @@
 <nav>
   <h2>🔹 Index</h2>
   <ul>
-    <li><a href="#protocols">🧬 Featured Protocols</a></li>
-    <li><a href="#tftincryptionelements">🔐 Quantum Encryption & TFT Protocols & Rare Elements</a></li>
-    <li><a href="#papers">📜 Curated Papers</a></li>
-    <li><a href="#spectralflux">🧪 Spectral Flux Imaging</a></li>
-    <li><a href="#aerospaceimg">🪐 Aerospace, Planetary Science & Imaging</a></li>
-    <li><a href="#dimrestriads">🧬 Dimensional Resonance & Triadic Systems</a></li>
-    <li><a href="#timeresonharmonics">🧿 Time, Resonance & Harmonics</a></li>
-    <li><a href="#pedagogy">🎓 Mythic Pedagogy & Curriculum</a></li>
-    <li><a href="#energy">⚡ Energy, Batteries & Fusion</a></li>
-    <li><a href="#infrastructure">🏛️ Mythic Infrastructure & Manifestation</a></li>
-    <li><a href="#humansystems">🧠 Human Systems, Health & Vision</a></li>
-    <li><a href="#media">🎙️ Media, Podcast & Sonic Forces</a></li>
-    <li><a href="#mentalhealth">🧠 Mental Health & Symbolic Systems</a></li>
-    <li><a href="#econgovglo">📊 Economics, Governance & Global Systems</a></li>
-    <li><a href="#sciencemath">🧪 Physics, Math & Scientific Method</a></li>
-    <li><a href="#cosmicphysics">🌌 Cosmic Physics, Gravity & Ghost Particles</a></li>
-    <li><a href="#musicspectrum">🎶 Music, Spectrum & Ultrasound</a></li>
-    <li><a href="#dwellings">🏠 Safety, Dwellings & Solar Confinement</a></li>
-    <li><a href="#labs">🧪 Labs & Experiments</a></li>
-    <li><a href="#cloud">☁️ Cloud & Deployment</a></li>
-    <li><a href="#badges">🧿 Badge Logic</a></li>
-    <li><a href="#validators">🧭 Validators & Dashboards</a></li>
-    <li><a href="#equations">🧮 Equations & Formal Logic</a></li>
-    <li><a href="#honor">🏅 Honor Roll & Remix Lineage</a></li>
-    <li><a href="#onboarding">🧙 Remixer Onboarding & Initiation</a></li>
-    <li><a href="#meta">📖 Manifesto & Governance Logic</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki#protocols">🧬 Featured Protocols</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki#tftincryptionelements">🔐 Quantum Encryption & TFT Protocols & Rare Elements</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki#papers">📜 Curated Papers</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki#spectralflux">🧪 Spectral Flux Imaging</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki#aerospaceimg">🪐 Aerospace, Planetary Science & Imaging</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki#dimrestriads">🧬 Dimensional Resonance & Triadic Systems</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki#timeresonharmonics">🧿 Time, Resonance & Harmonics</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki#pedagogy">🎓 Mythic Pedagogy & Curriculum</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki#energy">⚡ Energy, Batteries & Fusion</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki#infrastructure">🏛️ Mythic Infrastructure & Manifestation</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki#humansystems">🧠 Human Systems, Health & Vision</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki#media">🎙️ Media, Podcast & Sonic Forces</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki#mentalhealth">🧠 Mental Health & Symbolic Systems</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki#econgovglo">📊 Economics, Governance & Global Systems</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki#sciencemath">🧪 Physics, Math & Scientific Method</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki#cosmicphysics">🌌 Cosmic Physics, Gravity & Ghost Particles</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki#musicspectrum">🎶 Music, Spectrum & Ultrasound</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki#dwellings">🏠 Safety, Dwellings & Solar Confinement</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki#labs">🧪 Labs & Experiments</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki#cloud">☁️ Cloud & Deployment</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki#badges">🧿 Badge Logic</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki#validators">🧭 Validators & Dashboards</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki#equations">🧮 Equations & Formal Logic</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki#honor">🏅 Honor Roll & Remix Lineage</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki#onboarding">🧙 Remixer Onboarding & Initiation</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/wiki#meta">📖 Manifesto & Governance Logic</a></li>
   </ul>
 </nav>
 
 <section id="protocols">
-  <h2>🧬 Featured Protocols</h2>
+  <h2>🧬 Featured Protocols - TFT 3-Pack!</h2>
   <ul>
-    <li><a href="https://los.triadicwizards.win/agent-shell/README.md">agent-shell</a> – The environment layer</li>
+    <li><a href="https://los.triadicwizards.win/agent-shell/README.md">1)agent_shell</a> – The environment layer</li>
   <ul>
-    <li><a href="https://los.triadicwizards.win/TFTincryption/README.md">TFTincryption</a> – Divide-by-zero logic, triadic resonance, badge evolution, and flame-grade encryption.</li>
-    <li><a href="https://los.triadicwizards.win/MightyTHOR/README.md">MightyTHOR</a> – Runtime engine for scroll activation, validator onboarding, and contributor echo logic.</li>
+    <li><a href="https://los.triadicwizards.win/TFTincryption/README.md">2)TFTincryption</a> – Divide-by-zero logic, triadic resonance, badge evolution, and flame-grade encryption.</li>
+    <li><a href="https://los.triadicwizards.win/MightyTHOR/README.md">3)MightyTHOR</a> – Runtime engine for scroll activation, validator onboarding, and contributor echo logic.</li>
     <li><a href="https://github.com/umaywant2/TriadicFrameworks">GitHub TriadicFrameworks Core</a> – Modular curriculum, validator dashboards, and remix lineage protocols.</li>
   </ul>
 </section>
