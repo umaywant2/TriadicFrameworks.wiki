@@ -19,12 +19,12 @@
 <body>
 
 <header>
-  <p>Welcome to the mythic lattice of TriadicFrameworks—a modular, reproducible system for solving global problems using triadic resonance-based dimensional logic.<br />
+  <p>Welcome to the mythic lattice of TriadicFrameworks — a modular, reproducible system for solving global problems using triadic resonance-based dimensional logic.<br />
   “We don’t just build systems. We echo futures.”</p>
 </header>
 
 <section id="protocols">
-## 🧬 Featured Protocols
+<h2> 🧬 Featured Protocols</h2>
 
 ### TFT 3‑Pack
 The **TFT 3‑Pack** is the core triadic lattice of TriadicFrameworks:
@@ -37,8 +37,8 @@ Together, these three layers form the **TFT 3‑Pack** — a modular, remixable 
 
 ---
 
-### Core Framework
-- **TriadicFrameworks Core** → Modular curriculum, validator dashboards, and remix lineage protocols
+<h3> Core Framework</h3>
+- <b>TriadicFrameworks Core</b> → Modular curriculum, validator dashboards, and remix lineage protocols
 </section>
 
 <section id="papers">
