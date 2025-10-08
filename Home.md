@@ -29,9 +29,9 @@
 ### TFT 3‑Pack
 The **TFT 3‑Pack** is the core triadic lattice of TriadicFrameworks:
 
-- **Agent‑Shell** → Environment layer for core logic, bots, and resonance tools  
-- **TFTincryption** → Protocol layer for divide‑by‑zero logic, badge evolution, and flame‑grade encryption  
-- **MightyTHOR** → Orchestration layer for runtime activation, validator onboarding, and contributor echo logic  
+- [**Agent‑Shell**](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/agent_shell/QUICKSTART.md) → Environment layer for core logic, bots, and resonance tools  
+- [**TFTincryption**](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/TFTincryption/QUICKSTART.md) → Protocol layer for divide‑by‑zero logic, badge evolution, and flame‑grade encryption  
+- [**MightyTHOR**](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/MightyTHOR/QUICKSTART.md) → Orchestration layer for runtime activation, validator onboarding, and contributor echo logic  
 
 Together, these three layers form the **TFT 3‑Pack** — a modular, remixable engine for resonance‑based computation and governance.
 
