@@ -98,7 +98,7 @@ Together, these three layers form the **TFT 3‑Pack** — a modular, remixable 
   <ul>
     <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/_ideas/mythic_preface_template.md">Mythic Preface Template</a></li>
     <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/_ideas/education-humanifesto.md">Education Humanifesto</a></li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/_ideas/resonance-present-future.md">Resonance: Present & Future</a></li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/resonance-present-future.md">Resonance: Present & Future</a></li>
   </ul>
 </section>
 
