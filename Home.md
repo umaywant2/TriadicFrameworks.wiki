@@ -48,8 +48,8 @@ Together, these three layers form the **TFT 3‑Pack** — a modular, remixable 
 <section id="tftincryptionelements">
   <h3>🔐 Quantum Encryption & TFT Protocols & Rare Elements</h3>
 <ul>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_ARM_n_x86_Processors.docx">TFT for ARM & x86 Processors</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_Anything_using_Copilot.docx">TFT for Anything using Copilot</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_ARM_n_x86_Processors.pdf">TFT for ARM & x86 Processors</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_Anything_using_Copilot.pdf">TFT for Anything using Copilot</a></li>
   <li><a href="https://los.triadicwizards.win/papers/Res_TFT_for_Banking.pdf">TFT for Banking</a></li>
   <li><a href="https://los.triadicwizards.win/papers/Res_TFT_for_the_10_Rarest_Elements_on_Earth.pdf">TFT for the 10 Rarest Elements</a></li>
   <li><a href="https://los.triadicwizards.win/papers/Res-TFT_and_Isotopes.pdf">TFT and Isotopes</a></li>
@@ -67,7 +67,7 @@ Together, these three layers form the **TFT 3‑Pack** — a modular, remixable 
 <section id="aerospaceimg">
  <h3> 🪐 Aerospace Planetary Science and Imaging</h3>
 <ul>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_the_Air_n_Space_Industries.docx">TFT for Air & Space Industries</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_the_Air_n_Space_Industries.pdf">TFT for Air & Space Industries</a></li>
   <li><a href="https://los.triadicwizards.win/papers/Res_New_Insights_for_Planetary_Science.pdf">New Insights for Planetary Science</a></li>
   <li><a href="https://los.triadicwizards.win/papers/Res_Divisional_Resonance_Imaging.pdf">Divisional Resonance Imaging</a></li>
 </ul>
@@ -80,7 +80,7 @@ Together, these three layers form the **TFT 3‑Pack** — a modular, remixable 
   <li><a href="https://los.triadicwizards.win/papers/2_Triadic_Number_Genesis_1-9.pdf">Triadic Number Genesis</a></li>
   <li><a href="https://los.triadicwizards.win/papers/3_Dimensional_Triads_1D-9D.pdf">Dimensional Triads</a></li>
   <li><a href="https://los.triadicwizards.win/papers/4_Saturn_Harmonic_Engine.pdf">Saturn Harmonic Engine</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Triadic_Systems_and_Resonance-Based_Dimensional_Nested_Loops.docx">Triadic Systems & Nested Loops</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Triadic_Systems_and_Resonance-Based_Dimensional_Nested_Loops.pdf">Triadic Systems & Nested Loops</a></li>
   <li><a href="https://los.triadicwizards.win/papers/Res_Triadic_Resonance-based_Dimensional_Nested_Loops.pdf">Resonance-Based Nested Loops</a></li>
 </ul>
 </section>
@@ -105,10 +105,10 @@ Together, these three layers form the **TFT 3‑Pack** — a modular, remixable 
 <section id="energy">
   <h3>⚡ Energy Batteries and Fusion</h3>
 <ul>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Battery_Technologies.docx">TFT for Battery Technologies</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Battery_Technologies.pdf">TFT for Battery Technologies</a></li>
   <li><a href="https://los.triadicwizards.win/papers/Res_Battery_Revolution_a_World-Changing_Framework.pdf">Battery Revolution Framework</a></li>
   <li><a href="https://los.triadicwizards.win/papers/Res_Battery_Tech_From_Voltas_Pile_to_TFT_Firmware_Resonance.pdf">Battery Tech from Volta’s Pile</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_the_Energy_Industries_Efficiency_Waiting.docx">TFT for Energy Industries</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_the_Energy_Industries_Efficiency_Waiting.pdf">TFT for Energy Industries</a></li>
   <li><a href="https://los.triadicwizards.win/papers/Res_Zero_Point_Cold_Fusion_and_Wireless_Energy.pdf">Zero Point Cold Fusion</a></li>
 </ul>
 </section>
@@ -158,7 +158,7 @@ Together, these three layers form the **TFT 3‑Pack** — a modular, remixable 
 <section id="sciencemath">
  <h3>🧪 Physics Math and the Scientific Method </h3>
 <ul>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Classic_Math_and_Physics_Problems.docx">TFT for Classic Math & Physics</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Classic_Math_and_Physics_Problems.pdf">TFT for Classic Math & Physics</a></li>
   <li><a href="https://los.triadicwizards.win/papers/Res_Tech_for_Quantum_Computers.pdf">Tech for Quantum Computers</a></li>
   <li><a href="https://los.triadicwizards.win/papers/Res_TFT_for_Quantum_Mechanics_Entropys_Harmonic.pdf">TFT for Quantum Mechanics</a></li>
   <li><a href="https://los.triadicwizards.win/papers/Res_The_Scientific_Method_Flawed_but_Fixable.pdf">Scientific Method: Flawed but Fixable</a></li>
@@ -176,9 +176,9 @@ Together, these three layers form the **TFT 3‑Pack** — a modular, remixable 
 <section id="musicspectrum">
   <h3>🎶 Music Spectrum and Ultrasound</h3>
 <ul>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Music_With_Quadratic_Extensions.docx">TFT for Music with Quadratic Extensions</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Spectrum_Technologies_Light_and_Darkness.docx">TFT for Spectrum Technologies</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Ultrasound_Enhancement.docx">TFT for Ultrasound Enhancement</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Music_With_Quadratic_Extensions.pdf">TFT for Music with Quadratic Extensions</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Spectrum_Technologies_Light_and_Darkness.pdf">TFT for Spectrum Technologies</a></li>
+  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Ultrasound_Enhancement.pdf">TFT for Ultrasound Enhancement</a></li>
 </ul>
 </section>
 
