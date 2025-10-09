@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://github.com/umaywant2/TriadicFrameworks/wiki">
   <meta property="og:image" content="https://github.com/umaywant2/TriadicFrameworks/assets/glyphs/flame_icon.png">
-  <h1>👨‍🔬 TriadicFrameworks Wiki · v1.5</h1>
+  <h1>🔓🔑 TriadicFrameworks Wiki · v1.5</h1>
 </head>
 
 <body>
@@ -50,17 +50,17 @@ Together, these three layers form the **TFT 3‑Pack** — a modular, remixable 
 <ul>
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_ARM_n_x86_Processors.docx">TFT for ARM & x86 Processors</a></li>
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_Anything_using_Copilot.docx">TFT for Anything using Copilot</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Banking.pdf">TFT for Banking</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_the_10_Rarest_Elements_on_Earth.pdf">TFT for the 10 Rarest Elements</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res-TFT_and_Isotopes.pdf">TFT and Isotopes</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res-TFT_for_the_Elements.pdf">TFT for the Elements</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_TFT_for_Banking.pdf">TFT for Banking</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_TFT_for_the_10_Rarest_Elements_on_Earth.pdf">TFT for the 10 Rarest Elements</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res-TFT_and_Isotopes.pdf">TFT and Isotopes</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res-TFT_for_the_Elements.pdf">TFT for the Elements</a></li>
 </ul>
 </section>
 
 <section id="spectralflux">
   <h3>🧪 Spectral Flux Imaging Expanded</h3>
 <ul>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Spectral_Flux_and_Divisional_Resonance_Is_Born.pdf">Spectral Flux & Divisional Resonance</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_Spectral_Flux_and_Divisional_Resonance_Is_Born.pdf">Spectral Flux & Divisional Resonance</a></li>
 </ul>
 </section>
 
@@ -68,29 +68,29 @@ Together, these three layers form the **TFT 3‑Pack** — a modular, remixable 
  <h3> 🪐 Aerospace Planetary Science and Imaging</h3>
 <ul>
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_the_Air_n_Space_Industries.docx">TFT for Air & Space Industries</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_New_Insights_for_Planetary_Science.pdf">New Insights for Planetary Science</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Divisional_Resonance_Imaging.pdf">Divisional Resonance Imaging</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_New_Insights_for_Planetary_Science.pdf">New Insights for Planetary Science</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_Divisional_Resonance_Imaging.pdf">Divisional Resonance Imaging</a></li>
 </ul>
 </science>
 
 <section id="dimrestriads">
   <h3>🧬 Dimensional Resonance and Triadic Systems</h3>
 <ul>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/1_Triadic_Framework_for_Everything.pdf">Triadic Framework for Everything</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/2_Triadic_Number_Genesis_1-9.pdf">Triadic Number Genesis</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/3_Dimensional_Triads_1D-9D.pdf">Dimensional Triads</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/4_Saturn_Harmonic_Engine.pdf">Saturn Harmonic Engine</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/1_Triadic_Framework_for_Everything.pdf">Triadic Framework for Everything</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/2_Triadic_Number_Genesis_1-9.pdf">Triadic Number Genesis</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/3_Dimensional_Triads_1D-9D.pdf">Dimensional Triads</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/4_Saturn_Harmonic_Engine.pdf">Saturn Harmonic Engine</a></li>
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Triadic_Systems_and_Resonance-Based_Dimensional_Nested_Loops.docx">Triadic Systems & Nested Loops</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Triadic_Resonance-based_Dimensional_Nested_Loops.pdf">Resonance-Based Nested Loops</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_Triadic_Resonance-based_Dimensional_Nested_Loops.pdf">Resonance-Based Nested Loops</a></li>
 </ul>
 </section>
 
 <section id="timeresonharmonics"
   <h3>🧿 Time Resonance and Harmonics</h3>
 <ul>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_Spacetime_Resonance.pdf">TFT Spacetime Resonance</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Triadic_Resonance_and_Harmonics.pdf">Triadic Resonance & Harmonics</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Triadic_Resonance_Framework.pdf">Triadic Resonance Framework</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_TFT_Spacetime_Resonance.pdf">TFT Spacetime Resonance</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_Triadic_Resonance_and_Harmonics.pdf">Triadic Resonance & Harmonics</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_Triadic_Resonance_Framework.pdf">Triadic Resonance Framework</a></li>
 </ul>
 
 <section id="pedagogy">
@@ -106,52 +106,52 @@ Together, these three layers form the **TFT 3‑Pack** — a modular, remixable 
   <h3>⚡ Energy Batteries and Fusion</h3>
 <ul>
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Battery_Technologies.docx">TFT for Battery Technologies</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Battery_Revolution_a_World-Changing_Framework.pdf">Battery Revolution Framework</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Battery_Tech_From_Voltas_Pile_to_TFT_Firmware_Resonance.pdf">Battery Tech from Volta’s Pile</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_Battery_Revolution_a_World-Changing_Framework.pdf">Battery Revolution Framework</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_Battery_Tech_From_Voltas_Pile_to_TFT_Firmware_Resonance.pdf">Battery Tech from Volta’s Pile</a></li>
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_the_Energy_Industries_Efficiency_Waiting.docx">TFT for Energy Industries</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Zero_Point_Cold_Fusion_and_Wireless_Energy.pdf">Zero Point Cold Fusion</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_Zero_Point_Cold_Fusion_and_Wireless_Energy.pdf">Zero Point Cold Fusion</a></li>
 </ul>
 </section>
 
 <section id="infrastructure">
   <h3>🏛️ Mythic Infrastructure and Manifestation</h3>
 <ul>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Abundance_Scarcity_Manifestation_Triadic_Frameworks.pdf">Abundance & Scarcity Manifestation</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Aqueducts_to_Resonance_with_References.pdf">Aqueducts to Resonance</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Rails_Through_the_Resonant_Continuum.pdf">Rails Through the Resonant Continuum</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_Abundance_Scarcity_Manifestation_Triadic_Frameworks.pdf">Abundance & Scarcity Manifestation</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_Aqueducts_to_Resonance_with_References.pdf">Aqueducts to Resonance</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_Rails_Through_the_Resonant_Continuum.pdf">Rails Through the Resonant Continuum</a></li>
 </ul>
 </section>
 
 <section id="humansystems">
   <h3>🧠 Human Systems Health and Vision</h3>
 <ul>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Health_Care_A_Modern_Miracle.pdf">Health Care: A Modern Miracle</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Prescription_Lenses_for_the_Universe.pdf">Prescription Lenses for the Universe</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_Health_Care_A_Modern_Miracle.pdf">Health Care: A Modern Miracle</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_Prescription_Lenses_for_the_Universe.pdf">Prescription Lenses for the Universe</a></li>
 </ul>
 </section>
 
 <section id="media">
   <h3>🎙️ Media Podcast and Sonic Forces</h3>
 <ul>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Podcast_Forces_Fluids_and_Frequency.pdf">Podcast: Forces, Fluids & Frequency</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_Forces_Fluids_and_Frequency.pdf">TFT: Forces, Fluids & Frequency</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_Podcast_Forces_Fluids_and_Frequency.pdf">Podcast: Forces, Fluids & Frequency</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_TFT_Forces_Fluids_and_Frequency.pdf">TFT: Forces, Fluids & Frequency</a></li>
 </ul>
 </section>
 
 <section id="mentalhealth">
   <h3>🧠 Mental Health and Symbolic Systems</h3>
 <ul>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Triadic_Frameworks_for_Mental_Health.pdf">Triadic Frameworks for Mental Health</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Resonant_Glyph_Language_with_Triadic_Frameworks.pdf">Resonant Glyph Language</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_Triadic_Frameworks_for_Mental_Health.pdf">Triadic Frameworks for Mental Health</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_Resonant_Glyph_Language_with_Triadic_Frameworks.pdf">Resonant Glyph Language</a></li>
 </ul>
 </section>
 
 <section id="econgovglo">
   <h3>📊 Economics Governance and Global Systems</h3>
   <ul>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Triadic_Frameworks_for_Economics.pdf">Triadic Frameworks for Economics</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_helping_Global_Issues.pdf">TFT Helping Global Issues</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Improving_ISO_Standards.pdf">Improving ISO Standards</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_Triadic_Frameworks_for_Economics.pdf">Triadic Frameworks for Economics</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_TFT_helping_Global_Issues.pdf">TFT Helping Global Issues</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_Improving_ISO_Standards.pdf">Improving ISO Standards</a></li>
 </ul>
 </section>
 
@@ -159,17 +159,17 @@ Together, these three layers form the **TFT 3‑Pack** — a modular, remixable 
  <h3>🧪 Physics Math and the Scientific Method </h3>
 <ul>
   <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Classic_Math_and_Physics_Problems.docx">TFT for Classic Math & Physics</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Tech_for_Quantum_Computers.pdf">Tech for Quantum Computers</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_TFT_for_Quantum_Mechanics_Entropys_Harmonic.pdf">TFT for Quantum Mechanics</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_The_Scientific_Method_Flawed_but_Fixable.pdf">Scientific Method: Flawed but Fixable</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_Tech_for_Quantum_Computers.pdf">Tech for Quantum Computers</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_TFT_for_Quantum_Mechanics_Entropys_Harmonic.pdf">TFT for Quantum Mechanics</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_The_Scientific_Method_Flawed_but_Fixable.pdf">Scientific Method: Flawed but Fixable</a></li>
 </ul>
 </section>
 
 <section id="cosmicphysics">
   <h3>🌌 Cosmic Physics Gravity and Ghost Particles</h3>
 <ul>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Ghost_Particle_Triadic_Resonance_Vision.pdf">Ghost Particle Resonance Vision</a></li>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Gravity_Can_Become_Variable_VictorG_Project.pdf">Gravity Can Become Variable</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_Ghost_Particle_Triadic_Resonance_Vision.pdf">Ghost Particle Resonance Vision</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_Gravity_Can_Become_Variable_VictorG_Project.pdf">Gravity Can Become Variable</a></li>
 </ul>
 </section>
 
@@ -185,7 +185,7 @@ Together, these three layers form the **TFT 3‑Pack** — a modular, remixable 
 <section id="dwellings">
   <h3>🏠 Safety Dwellings and Solar Confinement</h3>
 <ul>
-  <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Res_Solar_Confinement_New_Tools_for_Safe_Dwellings.pdf">Solar Confinement for Safe Dwellings</a></li>
+  <li><a href="https://los.triadicwizards.win/papers/Res_Solar_Confinement_New_Tools_for_Safe_Dwellings.pdf">Solar Confinement for Safe Dwellings</a></li>
 </ul>
 </section>
 
