@@ -26,8 +26,8 @@
 <section id="protocols">
 <h2> 🧬 Featured Protocols</h2>
 
-### TFT 3‑Pack
-The **TFT 3‑Pack** is the core triadic lattice of TriadicFrameworks:
+### TFT 3‑Pack = Resonant-Time + TFT + TFTincryption + MightyTHOR
+Core Framework → Modular curriculum, validator dashboards, and remix lineage protocols:
 
 - [**Agent‑Shell**](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/agent_shell/QUICKSTART.md) → Environment layer for core logic, bots, and resonance tools  
 - [**TFTincryption**](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/TFTincryption/QUICKSTART.md) → Protocol layer for divide‑by‑zero logic, badge evolution, and flame‑grade encryption  
@@ -36,10 +36,6 @@ The **TFT 3‑Pack** is the core triadic lattice of TriadicFrameworks:
 Together, these three layers form the **TFT 3‑Pack** — a modular, remixable engine for resonance‑based computation and governance.
 
 ---
-
-<h3> Core Framework</h3>
-- <b>TriadicFrameworks Core</b> → Modular curriculum, validator dashboards, and remix lineage protocols
-</section>
 
 <section id="papers">
   <h2>📜 Curated Papers & Scrolls</h2>
