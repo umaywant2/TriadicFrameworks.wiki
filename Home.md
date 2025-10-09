@@ -96,9 +96,9 @@ Together, these three layers form the **TFT 3‑Pack** — a modular, remixable 
 <section id="pedagogy">
   <h3>🎓 Mythic Pedagogy and Curriculum</h3>
   <ul>
-    <li><a href="https://los.triadicframeworks.win/papers/mythic_preface_template.md">Mythic Preface Template</a></li>
-    <li><a href="https://los.triadicframeworks.win/papers/education-humanifesto.md">Education Humanifesto</a></li>
-    <li><a href="https://los.triadicframeworks.win/papers/resonance-present-future.md">Resonance: Present & Future</a></li>
+    <li><a href="https://los.triadicframeworks.win/_ideas/mythic_preface_template.md">Mythic Preface Template</a></li>
+    <li><a href="https://los.triadicframeworks.win/_ideas/education-humanifesto.md">Education Humanifesto</a></li>
+    <li><a href="https://los.triadicframeworks.win/_ideas/resonance-present-future.md">Resonance: Present & Future</a></li>
   </ul>
 </section>
 
