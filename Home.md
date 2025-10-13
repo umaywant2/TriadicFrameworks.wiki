@@ -13,11 +13,12 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://github.com/umaywant2/TriadicFrameworks/wiki">
   <meta property="og:image" content="https://github.com/umaywant2/TriadicFrameworks/assets/glyphs/flame_icon.png">
+  <meta name="google-site-verification" content="AiUFhKin7RAsd9MEOLzyQcvtnf0hJpDIUvUcBtXDcNs" />
   <h1>🔓🔑 TriadicFrameworks Wiki · v1.5</h1>
 </head>
 
 <body>
-google-site-verification: google81e2590270b04a9d.html
+
 <header>
   <p>Welcome to the mythic lattice of TriadicFrameworks — a modular, reproducible system for solving global problems using triadic resonance-based dimensional logic.<br />
   “We don’t just build systems. We echo futures.”</p>
