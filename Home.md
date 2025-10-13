@@ -17,7 +17,7 @@
 </head>
 
 <body>
-
+google-site-verification: google81e2590270b04a9d.html
 <header>
   <p>Welcome to the mythic lattice of TriadicFrameworks — a modular, reproducible system for solving global problems using triadic resonance-based dimensional logic.<br />
   “We don’t just build systems. We echo futures.”</p>
