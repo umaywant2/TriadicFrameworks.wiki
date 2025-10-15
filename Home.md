@@ -2,37 +2,37 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="title" content="TriadicFrameworks: Quantum Encryption, Curriculum, and Mythic Protocols">
-  <meta name="description" content="Explore TriadicFrameworks: reproducible labs, quantum-hostile encryption (TFTincryption), badge logic, and mythic curriculum modules.">
-  <meta name="keywords" content="TriadicFrameworks, TFTincryption, quantum encryption, badge logic, mythic curriculum, reproducibility, validator dashboards, modular protocols, remix lineage, MightyTHOR, glyph evolution, honor roll, scroll rituals, emotional onboarding, planetary governance, resonance atlas, Triadic Wizards">
+  <meta name="title" content="TriadicFrameworks">
+  <meta name="description" content="Explore TriadicFrameworks: 3Pack: nous, enTFT, tops.">
+  <meta name="keywords" content="TriadicFrameworks, enTFT, nous, reproducibility, modular protocols, remix lineage, tops, governance, resonance atlas">
   <meta name="author" content="Nawder Loswin">
   <meta name="robots" content="index, follow">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta property="og:title" content="TriadicFrameworks: Mythic Protocols & Quantum Encryption">
-  <meta property="og:description" content="Badge logic, scroll rituals, and reproducible labs for remixers and validators.">
+  <meta property="og:title" content="TriadicFrameworks: Protocols & Quantum Encryption">
+  <meta property="og:description" content="reproducible for remixers and validators.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://github.com/umaywant2/TriadicFrameworks/wiki">
-  <meta property="og:image" content="https://github.com/umaywant2/TriadicFrameworks/assets/glyphs/flame_icon.png">
+  <meta property="og:image" content="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/images/med-header.png">
   <meta name="google-site-verification" content="AiUFhKin7RAsd9MEOLzyQcvtnf0hJpDIUvUcBtXDcNs" />
-  <h1>🔓🔑 TriadicFrameworks Wiki · v1.5</h1>
+  <h1>🔓🔑 TriadicFrameworks Wiki · v1.6</h1>
 </head>
 
 <body>
 
 <header>
-  <p>Welcome to the mythic lattice of TriadicFrameworks — a modular, reproducible system for solving global problems using triadic resonance-based dimensional logic.<br />
+  <p>Welcome to the lattice of TriadicFrameworks — a modular, reproducible system for solving global problems using triadic resonance-based dimensional logic.<br />
   “We don’t just build systems. We echo futures.”</p>
 </header>
 
 <section id="protocols">
 <h2> 🧬 Featured Protocols</h2>
 
-### TFT 3‑Pack = Resonant-Time + TFT + TFTincryption + MightyTHOR
-Core Framework → Modular curriculum, validator dashboards, and remix lineage protocols:
+### TFT 3‑Pack = nous + enTFT + tops
+Core Framework → Modular, dashboards, and remix protocols:
 
-- [**Agent‑Shell**](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/agent_shell/QUICKSTART.md) → Environment layer for core logic, bots, and resonance tools  
-- [**TFTincryption**](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/TFTincryption/QUICKSTART.md) → Protocol layer for divide‑by‑zero logic, badge evolution, and flame‑grade encryption  
-- [**MightyTHOR**](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/MightyTHOR/QUICKSTART.md) → Orchestration layer for runtime activation, validator onboarding, and contributor echo logic  
+- [**nous**](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/TFT_3Pack_v1.3/tft/nous/QUICKSTART.md) → Environment layer for core logic, bots, and resonance tools  
+- [**enTFT**](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/TFT_3Pack_v1.3/tft/enTFT/QUICKSTART.md) → Protocol layer for divide‑by‑zero logic, evolution, and universe‑grade encryption  
+- [**tops**](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/TFT_3Pack_v1.3/tft/tops/QUICKSTART.md) → Orchestration layer for runtime activation  
 
 Together, these three layers form the **TFT 3‑Pack** — a modular, remixable engine for resonance‑based computation and governance.
 
@@ -40,7 +40,7 @@ Together, these three layers form the **TFT 3‑Pack** — a modular, remixable 
 
 <section id="papers">
   <h2>📜 Curated Papers & Scrolls</h2>
-  <p>Legacy-grade documents spanning quantum encryption, dimensional resonance, mythic pedagogy, and planetary governance.</p>
+  <p>Legacy-grade documents spanning quantum encryption, dimensional resonance, pedagogy, and governance.</p>
 
 <section id="tftincryptionelements">
   <h3>🔐 Quantum Encryption & TFT Protocols & Rare Elements</h3>
@@ -201,26 +201,8 @@ Together, these three layers form the **TFT 3‑Pack** — a modular, remixable 
 <section id="cloud">
   <h2>☁️ Cloud & Deployment</h2>
   <ul>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/cloud/azure/README_Azure.md">Azure Deployment Guide</a> – TFT agents, autoscaling, glyphstream overlays.</li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/cloud/aws/README_AWS.md">AWS Deployment Guide</a> – Runtime overlays, badge triggers, and validator routing.</li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/cloud/gcp/README_GCP.md">GCP Deployment Guide</a> – Glyphstream orchestration and flame hook integration.</li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/cloud/azure/README_Azure.md">Azure Deployment Guide</a> – TFT agents, autoscaling, overlays.</li>
     <li><a href="https://github.com/aws-samples/aws-tic3-overlays">AWS TIC-3 Overlays (External)</a> – Security overlays aligned with NIST and TIC 3.0 for hybrid and containerized deployments.</li>
-  </ul>
-</section>
-
-<section id="badges">
-  <h2>🧿 Badge Logic</h2>
-  <ul>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/badges/badge_chamber_designs.md">Badge Chamber Designs</a> – Scroll architecture for badge evolution.</li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/badges/badge_trigger_papers_index.md">Trigger Papers Index</a> – Activation logic and contributor rituals.</li>
-  </ul>
-</section>
-
-<section id="onboarding">
-  <h2>🧙 Remixer Onboarding & Initiation</h2>
-  <ul>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/initiation/initiation_protocol.md">Initiation Protocol</a> – Scroll logic for onboarding new remixers into the lattice.</li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/initiation/membership_protocol.md">Membership Protocol</a> – Guild entry rituals and contributor alignment logic.</li>
   </ul>
 </section>
 
