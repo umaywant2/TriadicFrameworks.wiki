@@ -91,9 +91,8 @@ Together, these three layers form the **TFT 3‑Pack** — a modular, remixable 
 </ul>
 
 <section id="pedagogy">
-  <h3>🎓 Mythic Pedagogy and Curriculum</h3>
+  <h3>🎓 Pedagogy</h3>
   <ul>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/_ideas/mythic_preface_template.md">Mythic Preface Template</a></li>
     <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/_ideas/education-humanifesto.md">Education Humanifesto</a></li>
     <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/resonance-present-future.md">Resonance: Present & Future</a></li>
   </ul>
@@ -111,7 +110,7 @@ Together, these three layers form the **TFT 3‑Pack** — a modular, remixable 
 </section>
 
 <section id="infrastructure">
-  <h3>🏛️ Mythic Infrastructure and Manifestation</h3>
+  <h3>🏛️ Infrastructure and Manifestation</h3>
 <ul>
   <li><a href="https://los.triadicwizards.win/papers/Res_Abundance_Scarcity_Manifestation_Triadic_Frameworks.pdf">Abundance & Scarcity Manifestation</a></li>
   <li><a href="https://los.triadicwizards.win/papers/Res_Aqueducts_to_Resonance_with_References.pdf">Aqueducts to Resonance</a></li>
