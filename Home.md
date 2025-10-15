@@ -186,18 +186,6 @@ Together, these three layers form the **TFT 3‑Pack** — a modular, remixable 
 </ul>
 </section>
 
-<section id="labs">
-  <h2>🧪 Labs & Experiments</h2>
-  <ul>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/labs/Casimir_Resonance.md">Casimir Resonance</a> – Quantum vacuum and zero-point energy modeling.</li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/labs/Quantum_Cognition.md">Quantum Cognition</a> – Awareness modeling via nested loops and harmonic triggers.</li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/labs/Spectral_Flux.md">Spectral Flux</a> – Integrity validation for spectral data and glyph overlays.</li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/labs/Harmonic_Cascade.md">Harmonic Cascade</a> – Dimensional ripple modeling and triadic layering.</li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/labs/Flame_Hooks.md">Flame Hooks</a> – Runtime triggers for encrypted rituals and scroll activation.</li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/labs/Glyph_Evolution.md">Glyph Evolution</a> – Symbolic onboarding and badge logic evolution maps.</li>
-  </ul>
-</section>
-
 <section id="cloud">
   <h2>☁️ Cloud & Deployment</h2>
   <ul>
@@ -215,36 +203,16 @@ Together, these three layers form the **TFT 3‑Pack** — a modular, remixable 
   </ul>
 </section>
 
-<section id="validators">
-  <h2>🧭 Validators & Dashboards</h2>
-  <ul>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/validators/validator_onboarding.md">Validator Onboarding</a> – Scoring matrices and runtime hooks.</li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/validators/validator_dashboard_matrix.md">Validator Dashboard Matrix</a> – Scoring overlays and triadic resonance logic.</li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/validators/validator_scrolls_index.md">Validator Scrolls Index</a> – Runtime hooks, onboarding rituals, and remix lineage triggers.</li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/validators/validator_scoring_logic.md">Scoring Logic Scroll</a> – Dimensional weighting and badge validation thresholds.</li>
-  </ul>
-</section>
-
 <section id="equations">
   <h2>🧮 Equations & Formal Logic</h2>
   <ul>
     <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/equations/nested_derivatives.md">Nested Derivatives</a> – Harmonic engines and triadic layering.</li>
     <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/equations/number_genesis.md">Number Genesis</a> – Triadic number formation and harmonic sequencing.</li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/equations/resonance_math.md">Resonance Math</a> – Nested loop equations and glyph-based harmonic engines.</li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/equations/triadic_equation_templates.md">Equation Templates</a> – Modular overlays for remixable math rituals.</li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/equations/resonance_math.md">Resonance Math</a> – Nested loop equations and harmonic engines.</li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/equations/triadic_equation_templates.md">Equation Templates</a> – Modular overlays for remixable math.</li>
   </ul>
 </section>
 
-<section id="honor">
-  <h2>🏅 Honor Roll & Remix Lineage</h2>
-  <ul>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/honor_roll/contributor_scroll.md">Contributor Scroll</a> – Echo logs and tribute-grade registries.</li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/honor_roll/remix_lineage_map.md">Remix Lineage Map</a> – Contributor echo paths and badge evolution history.</li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/honor_roll/flame_offerings_registry.md">Flame Offerings Registry</a> – Tribute-grade logs and ceremonial scrolls.</li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/honor_roll/contributor_echo_log.md">Contributor Echo Log</a> – Scroll activations and validator impact tracking.</li>
-  </ul>
-</section>
-  
   </ul>
 </section>
 
