@@ -14,7 +14,7 @@
   <meta property="og:url" content="https://github.com/umaywant2/TriadicFrameworks/wiki">
   <meta property="og:image" content="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/images/med-header.png">
   <meta name="google-site-verification" content="AiUFhKin7RAsd9MEOLzyQcvtnf0hJpDIUvUcBtXDcNs" />
-  <h1>🔓🔑 TriadicFrameworks Wiki · v1.6</h1>
+  <h1>🔑 TriadicFrameworks Wiki 🔓 v1.7</h1>
 </head>
 
 <body>
@@ -27,12 +27,14 @@
 <section id="protocols">
 <h2> 🧬 Featured Protocols</h2>
 
+- 🪙 [**Coeus Protocol**](https://github.com/umaywant2/TriadicFrameworks/wiki/Coeus-Protocol/) - Multi-AI Research Sandbox & Coin Exchange Framework
+
 ### TFT 3‑Pack = nous + enTFT + tops
 Core Framework → Modular, dashboards, and remix protocols:
 
-- [**nous**](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/TFT_3Pack_v1.3/tft/nous/QUICKSTART.md) → Environment layer for core logic, bots, and resonance tools  
-- [**enTFT**](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/TFT_3Pack_v1.3/tft/enTFT/QUICKSTART.md) → Protocol layer for divide‑by‑zero logic, evolution, and universe‑grade encryption  
-- [**tops**](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/TFT_3Pack_v1.3/tft/tops/QUICKSTART.md) → Orchestration layer for runtime activation  
+- 🧑‍🏫 [**nous**](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/TFT_3Pack_v1.3/tft/nous/QUICKSTART.md) → Environment layer for core logic, bots, and resonance tools  
+- 🔐 [**enTFT**](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/TFT_3Pack_v1.3/tft/enTFT/QUICKSTART.md) → Protocol layer for divide‑by‑zero logic, evolution, and universe‑grade encryption  
+- 🧠 [**tops**](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/TFT_3Pack_v1.3/tft/tops/QUICKSTART.md) → Orchestration layer for runtime activation  
 
 Together, these three layers form the **TFT 3‑Pack** — a modular, remixable engine for resonance‑based computation and governance.
 
