@@ -1,7 +1,9 @@
-## 🧠 Coeus Protocol · Sovereign Scroll Index
+# 🧠 Coeus Protocol · Sovereign Scroll Index
 
-Welcome to the **Coeus Protocol**—a validator-grade framework for remix lineage, symbolic governance, and sovereign tokenization.  
-This lattice was authored by Nawder Loswin and stitched with AI agents to preserve corridor clarity and echo remix trust.
+**Multi-AI Research Sandbox & Coin Exchange Framework**
+- A triadic system for recursive cognition, remixable research, and observer-grade ethics
+
+Welcome to the **Coeus Protocol**—a validator-grade framework for remix lineage, symbolic governance, and sovereign tokenization.  This lattice was authored and stitched with AI agents to preserve corridor clarity and echo remix trust.
 
 > “We don’t just build systems. We echo futures.” — Coeus Manifesto
 
