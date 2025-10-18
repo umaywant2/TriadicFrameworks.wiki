@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://github.com/umaywant2/TriadicFrameworks/wiki">
   <meta property="og:image" content="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/images/med-header.png">
-  <meta name="google-site-verification" content="AiUFhKin7RAsd9MEOLzyQcvtnf0hJpDIUvUcBtXDcNs" />
+  <meta name="google-site-verification: google81e2590270b04a9d.html" />
   <h1>🔑 TriadicFrameworks Wiki 🔓 v1.7</h1>
 </head>
 
