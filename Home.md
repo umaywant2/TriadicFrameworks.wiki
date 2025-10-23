@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="title" content="TriadicFrameworks">
-  <meta name="description" content="Explore TriadicFrameworks: 3Pack: nous, enTFT, tops.">
-  <meta name="keywords" content="TriadicFrameworks, enTFT, nous, reproducibility, modular protocols, remix lineage, tops, governance, resonance atlas">
+  <meta name="description" content="Explore TriadicFrameworks: 3Pack: nous, entft, tops.">
+  <meta name="keywords" content="TriadicFrameworks, reproducibility, modular protocols, remix lineage, governance, resonance atlas, TFT, TFT_3Pack, TFT_3Pack_v1.3, entft, nous, tops, mythmatic, mythmatical, resonance clarity, loop clarity, virtual worlds, replicators, transporters, consciousness transfers, divisional resonance, dimensional resonance, universe resonance keys, virtual universe, nawderian theorem, nawderian constants">
   <meta name="author" content="Nawder Loswin">
   <meta name="robots" content="index, follow">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,7 +14,7 @@
   <meta property="og:url" content="https://github.com/umaywant2/TriadicFrameworks/wiki">
   <meta property="og:image" content="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/images/med-header.png">
   <meta name="google-site-verification: google81e2590270b04a9d.html" />
-  <h1>🔑 TriadicFrameworks Wiki 🔓 v1.7</h1>
+  <h1>🔑 TriadicFrameworks Wiki 🔓 v1.8</h1>
 </head>
 
 <body>
