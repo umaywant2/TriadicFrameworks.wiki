@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://github.com/umaywant2/TriadicFrameworks/raw/main/docs/images/org-header.png">
 
 <!-- Twitter Card -->
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="https://github.com/umaywant2/TriadicFrameworks/raw/main/docs/images/org-header.png">
 <meta name="twitter:title" content="TriadicFrameworks — Mythmatical Physics & Simulation">
 <meta name="twitter:description" content="Scrollkeeper-grade physics, corridor fidelity, and virtual soul minting.">
 <meta name="twitter:image" content="https://github.com/umaywant2/TriadicFrameworks/raw/main/docs/images/org-header.png">
