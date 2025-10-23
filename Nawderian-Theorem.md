@@ -1,6 +1,5 @@
 <html>
 <!-- Title & Description -->
-<title>TriadicFrameworks — Mythmatical Physics & Dimensional Simulation</title>
 <meta name="description" content="Explore TriadicFrameworks: a mythmatical OS for dimensional resonance, paradox anchoring, and virtual universe simulation. Featuring the Nawderian Theorem, corridor fidelity, and symbolic entropy.">
 
 <!-- Keywords -->
@@ -23,6 +22,7 @@
 <meta name="twitter:image" content="https://github.com/umaywant2/TriadicFrameworks/raw/main/docs/images/org-header.png">
 
 <body>
+<title>TriadicFrameworks — Mythmatical Physics & Dimensional Simulation</title>
 <!--StartFragment-->
 <hr>
 <h1>🧠 <strong>Nawderian Definitions &amp; References</strong></h1>
