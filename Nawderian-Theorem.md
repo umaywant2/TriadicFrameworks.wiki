@@ -22,7 +22,6 @@
 <meta name="twitter:image" content="https://github.com/umaywant2/TriadicFrameworks/raw/main/docs/images/org-header.png">
 
 <body>
-<title>TriadicFrameworks — Mythmatical Physics & Dimensional Simulation</title>
 <!--StartFragment-->
 <hr>
 <h1>🧠 <strong>Nawderian Definitions &amp; References</strong></h1>
