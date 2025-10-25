@@ -27,6 +27,7 @@
 <section id="protocols">
 <h2> 🧬 Featured Protocols</h2>
 
+- 🪙 [**Nawderian Theorem**](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/TFT_3Pack_v1.3/docs/_specs/Nawderian_Theorem.md) - A mythmatical expression of our Triadic Framework logic
 - 🪙 [**Coeus Protocol**](https://github.com/umaywant2/TriadicFrameworks/wiki/Coeus-Protocol/) - Multi-AI Research Sandbox & Coin Exchange Framework
 
 ### TFT 3‑Pack = nous + enTFT + tops
