@@ -211,7 +211,7 @@ Together, these three layers form the **TFT 3‑Pack** — a modular, remixable 
     <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/equations/nested_derivatives.md">Nested Derivatives</a> – Harmonic engines and triadic layering.</li>
     <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/equations/number_genesis.md">Number Genesis</a> – Triadic number formation and harmonic sequencing.</li>
     <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/equations/resonance_math.md">Resonance Math</a> – Nested loop equations and harmonic engines.</li>
-    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/equations/triadic_equation_templates.md">Equation Templates</a> – Modular overlays for remixable math.</li>
+    <li><a href="https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/equations/triadic_equation_gallery.md">Equation Templates</a> – Modular overlays for remixable math.</li>
   </ul>
 </section>
 
