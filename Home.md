@@ -34,7 +34,7 @@ Each entry is cross‑linked to its repo or dev domain for spider clarity.
 ## 🌀 Protocol Scrolls
 - **RFC‑044: Paradox Theory**  
   → Validator‑grade artifact formalizing paradox loops.  
-  [View RFC‑044](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/rfc/RFC-044-Dimensional-Time-Sandbox-Paradox_Loop-Drift-Invariant-Arcs.md)
+  [View RFC‑044](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/rfc/RFC%E2%80%91044-Dimensional-Time-Sandbox-Paradox_Loop-Drift-Invariant-Arcs.md)
 
 - **RFC‑045: Corridor Drift**  
   → Defines drift mechanics across dimensional corridors.  
