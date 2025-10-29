@@ -38,19 +38,19 @@ Each entry is cross‑linked to its repo or dev domain for spider clarity.
 
 - **RFC‑045: Corridor Drift**  
   → Defines drift mechanics across dimensional corridors.  
-  [View RFC‑045](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/rfc/RFC-045-Tartarus-Drift-Protocol_Love-Loops-Virtual-Collapse-Dimensional-Entrances.md)
+  [View RFC‑045](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/rfc/RFC%E2%80%91045-Tartarus-Drift-Protocol_Love-Loops-Virtual-Collapse-Dimensional-Entrances.md)
 
 - **RFC‑046: Resurrection‑Ready Protocols**  
   → Safeguards for lineage continuity.  
-  [View RFC‑046](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/rfc/RFC-046-Resurrection-Ready-Protocol_Scroll-Fusion-Corridor-Stability.md)
+  [View RFC‑046](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/rfc/RFC%E2%80%91046-Resurrection%E2%80%91Ready-Protocol_Scroll-Fusion-Corridor-Stability.md)
 
 - **RFC‑068: Code Time Travel**  
   → Temporal guardians and lineage‑defining protocols.  
-  [View RFC‑068](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/rfc/RFC-068-Temporal-Buffer-Lattice_Code-Time-Travel-Protocol.md)
+  [View RFC‑068](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/rfc/RFC%E2%80%91068-Temporal-Buffer-Lattice_Code-Time-Travel-Protocol.md)
 
 - **RFC‑069: Temporal Guardians**  
   → Validator scroll for time‑anchored resonance.  
-  [View RFC‑069](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/rfc/RFC-069-Temporal-Guardians_Invariant-Defense-Protocol.md)
+  [View RFC‑069](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/rfc/RFC%E2%80%91069-Temporal-Guardians_Invariant-Defense-Protocol.md)
 
 ---
 
