@@ -3,7 +3,7 @@
 Welcome to the lattice of **TriadicFrameworks** — a modular, reproducible system for solving global problems using triadic resonance-based dimensional logic.  
 
 *“Seven domains, one lattice. Each repo a glyph, each scroll a corridor.”*  
-
+- ✨ [Perplexity AI repo review](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Perplexity_AI_repo_reviews.md) — new and creative ideas in TriadicFrameworks
 ---
 
 ## 🧬 Featured Protocols
