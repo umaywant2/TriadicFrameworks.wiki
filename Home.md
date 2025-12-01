@@ -7,7 +7,7 @@ Welcome to the lattice of **TriadicFrameworks** — a modular, reproducible syst
 ---
 
 ## 🧬 Featured Protocols
-- 🪙 [Nawderian Theorem](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/TFT_3Pack_v1.3/docs/_specs/Nawderian_Theorem.md) — Mythmatical expression of Triadic Framework logic  
+- 🪙 [Nawderian Theorem](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/_ideas/Nawderian_Theorem.md) — Mythmatical expression of Triadic Framework logic  
 - 🪙 [Coeus Protocol](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/Coeus/README.md) — Multi-AI Research Sandbox & Coin Exchange Framework  
 - 🌀 [Virtual Compute Gateway (VCG)](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/projects/VCG/README.md) — Corridor protocols, resonance handshakes, and safeguards  
 
