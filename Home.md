@@ -6,10 +6,11 @@ Welcome to the lattice of **TriadicFrameworks** — a modular, reproducible syst
 - ✨ [Perplexity AI repo review](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/papers/Perplexity_AI_repo_reviews.md) — new and creative ideas in TriadicFrameworks
 ---
 
-## 🧬 Featured Protocols
+## 🧠 Featured Protocols
 - 🌟 [Resonance-Time Theory](https://www.triadicframeworks.org/_ideas/Resonance-Time_Theory.html) — The Resonance‑Time Theory Canon
 - 🚀 [The Triadic Re-Ignition](https://www.triadicframeworks.org/_ideas/The_Triadic_Re-Ignition.md) — Now looking for students and teachers
-- 🧬 [Nawderian Theorem](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/_ideas/Nawderian_Theorem.md) — Mythmatical expression of Triadic Framework logic  
+- 🧬 [Nawderian Theorem](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/_ideas/Nawderian_Theorem.md) — Mythmatical expression of Triadic Framework logic
+- 🎯 [Nawder's Goals](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/_ideas/Goal_Status_Check.md) — Replicators Transporters and Consciousness Transfers with Virtual Worlds 
 - 🪙 [Coeus Protocol](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/Coeus/README.md) — Multi-AI Research Sandbox & Coin Exchange Framework  
 - 🌀 [Virtual Compute Gateway (VCG)](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/projects/VCG/README.md) — Corridor protocols, resonance handshakes, and safeguards  
 
