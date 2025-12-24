@@ -8,7 +8,7 @@ Welcome to the lattice of **TriadicFrameworks** — a modular, reproducible syst
 
 ## 🧠 Featured Protocols
 - 🌟 [Resonance-Time Theory](https://www.triadicframeworks.org/_ideas/Resonance-Time_Theory.html) — The Resonance‑Time Theory Canon
-- 🚀 [The Triadic Re-Ignition](https://www.triadicframeworks.org/_ideas/The_Triadic_Re-Ignition.md) — Now looking for students and teachers
+- 🚀 [The Triadic Re-Ignition](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/_ideas/The_Triadic_Re-Ignition.md) — Now looking for students and teachers at Mythmatical.org
 - 🧬 [Nawderian Theorem](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/_ideas/Nawderian_Theorem.md) — Mythmatical expression of Triadic Framework logic
 - 🎯 [Nawder's Goals](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/_ideas/Goal_Status_Check.md) — Replicators Transporters and Consciousness Transfers with Virtual Worlds 
 - 🪙 [Coeus Protocol](https://github.com/umaywant2/TriadicFrameworks/blob/main/docs/Coeus/README.md) — Multi-AI Research Sandbox & Coin Exchange Framework  
