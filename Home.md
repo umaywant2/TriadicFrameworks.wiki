@@ -4,6 +4,13 @@
 <h2>Purpose of This Page</h2>
 <p>This page describes <strong>RTT‑Inside as it exists today</strong>.</p>
 <p>It is not a historical record, a speculative roadmap, or a replacement for the Canon Scroll. Instead, it serves as a <strong>living architectural snapshot</strong>—a place for readers, developers, operators, and educators to understand:</p>
+<p><strong>How to cite the Resonance Substrate Model (RSM):</strong></p>
+<p>
+  Loswin, A. W. (2026).
+  <em>Resonance Substrate Model (RSM): Dimensional Substrate Framework for Multi‑Domain Analysis</em>
+  (v1.0.0). Zenodo.
+  <a href="https://doi.org/10.5281/zenodo.18227748">https://doi.org/10.5281/zenodo.18227748</a>
+</p>
 <ul>
 <li>What is stable</li>
 <li>What is evolving</li>
