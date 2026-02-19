@@ -5,6 +5,20 @@ This page is intended for orientation, navigation, and stewardship.
 
 ---
 
+---
+
+### 🧭 How to Use This Index
+
+- **Start at the Core** if you’re new  
+- **Dive into Substrates** for foundations  
+- **Use Protocols** to apply and test  
+- **Explore Domains** to see the canon in action  
+
+This index is intentionally **non‑linear**.  
+The canon is meant to be explored structurally, not sequentially.
+
+---
+
 ## 🏠 Core & Entry Points
 
 - **TriadicFrameworks (Root)**  
@@ -142,13 +156,122 @@ This page is intended for orientation, navigation, and stewardship.
 
 ---
 
-### 🧭 How to Use This Index
+## 🧪 Scanning, Validation & Calibration Protocols
 
-- **Start at the Core** if you’re new  
-- **Dive into Substrates** for foundations  
-- **Use Protocols** to apply and test  
-- **Explore Domains** to see the canon in action  
+These pages define how regimes are detected, tested, and validated across substrates and domains.
 
-This index is intentionally **non‑linear**.  
-The canon is meant to be explored structurally, not sequentially.
+- **Dimensional Substrate Regime Scanning Protocol**  
+  https://www.triadicframeworks.org/dimensional_substrate_regime_scanning_protocol/
 
+- **Spacetime Micro‑Agent Validations**  
+  https://www.triadicframeworks.org/spacetime_micro_agent_validations/
+
+- **Substrate Exposure Assay**  
+  https://www.triadicframeworks.org/substrate_exposure_assay/
+
+- **Substrate Communications**  
+  https://www.triadicframeworks.org/substrate_communications/
+
+- **Regime Blindness Checklist**  
+  https://www.triadicframeworks.org/regime_blindness_checklist/
+
+- **AI Drift Calibration**  
+  https://www.triadicframeworks.org/ai-drift-calibration/
+
+---
+
+## 🏭 Applied Substrate & Regime Models
+
+Domain‑specific regime mappings that demonstrate how substrate awareness scales into real systems.
+
+- **Manufacturing Substrate Regime Model**  
+  https://www.triadicframeworks.org/manufacturing_substrate_regime_model/
+
+- **Enterprise Structural Awareness**  
+  https://www.triadicframeworks.org/enterprise_structural_awareness/
+
+- **Global Energy Regime Awareness**  
+  https://www.triadicframeworks.org/global_energy_regime_awareness/
+
+---
+
+## ⏱️ Physical & Scientific Anchors
+
+Canonical physical references used to ground abstract regimes in measurable reality.
+
+- **Atomic Clocks**  
+  https://www.triadicframeworks.org/atomic_clocks/
+
+- **AlphaFold Substrate Alignments**  
+  https://www.triadicframeworks.org/alphafold_substrate_alignments/
+
+- **Scientific Instrument Review**  
+  https://www.triadicframeworks.org/scientific_instrument_review/
+
+---
+
+## 🧠 vST — Vectorized Substrate Tooling
+
+Concrete implementations of vST across modern computational substrates.
+
+- **vST for Large Language Models**  
+  https://www.triadicframeworks.org/vst_for_large_language_models/
+
+- **vST for Protein Language Models**  
+  https://www.triadicframeworks.org/vst_for_protein_language_models/
+
+- **vST for Scientific Simulators**  
+  https://www.triadicframeworks.org/vst_for_scientific_simulators/
+
+- **vST for Robotics & Control Policies**  
+  https://www.triadicframeworks.org/vst_for_robotics_and_control_policies/
+
+- **vST for Embedding Stores & Vector Databases**  
+  https://www.triadicframeworks.org/vst_for_embedding_stores_vector_databases/
+
+- **vST for Generative Models**  
+  https://www.triadicframeworks.org/vst_for_generative_models/
+
+- **vST for Multi‑Model Alignment**  
+  https://www.triadicframeworks.org/vst_for_multi_model_alignment/
+
+---
+
+## 📐 Structural Mathematics & Tooling
+
+Foundational tools that support regime‑aware reasoning across domains.
+
+- **Structuring Mathematics**  
+  https://www.triadicframeworks.org/structuring_mathematics/
+
+- **Domain Tool Primers**  
+  https://www.triadicframeworks.org/domain_tool_primers/
+
+---
+
+## 🌍 Ecological & Systemic Context
+
+Macro‑scale system awareness and feedback loops.
+
+- **Eco‑Echosystem**  
+  https://www.triadicframeworks.org/ecoechosystem/
+
+---
+
+## 🔺 Triadic Core
+
+- **Triadic Framework (Core)**  
+  https://www.triadicframeworks.org/triadic/
+
+---
+
+### Why this completes the Wiki
+
+With these additions, the Wiki index now:
+
+- Covers **theory → substrate → protocol → tooling → domain**
+- Shows how RTT moves from **concept to calibration**
+- Makes vST a *first‑class citizen*, not an appendix
+- Preserves **structural readability** even at scale
+
+At this point, the Wiki is no longer a list — it’s a **map**.
