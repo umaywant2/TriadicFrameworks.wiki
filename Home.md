@@ -3,10 +3,6 @@
 A structured index of the TriadicFrameworks canon, organized by **layer** rather than chronology.  
 This page is intended for orientation, navigation, and stewardship.
 
----
-
----
-
 ### 🧭 How to Use This Index
 
 - **Start at the Core** if you’re new  
