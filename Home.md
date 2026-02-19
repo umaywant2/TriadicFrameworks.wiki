@@ -1,4 +1,4 @@
-# 🧭 TriadicFrameworks — Wiki Index
+# ✨ TriadicFrameworks — Wiki Index
 
 A structured index of the TriadicFrameworks canon, organized by **layer** rather than chronology.  
 This page is intended for orientation, navigation, and stewardship.
