@@ -1,195 +1,154 @@
-<html>
-<body>
-<h1>RTT‑Inside: Current State &amp; Living Architecture 🧭📈</h1>
-<h2>Purpose of This Page</h2>
-<p>This page describes <strong>RTT‑Inside as it exists today</strong>.</p>
-<p>It is not a historical record, a speculative roadmap, or a replacement for the Canon Scroll. Instead, it serves as a <strong>living architectural snapshot</strong>—a place for readers, developers, operators, and educators to understand:</p>
-<p><strong>How to cite the Resonance Substrate Model (RSM):</strong></p>
-<p>
-  Loswin, A. W. (2026).
-  <em>Resonance Substrate Model (RSM): Dimensional Substrate Framework for Multi‑Domain Analysis</em>
-  (v1.0.0). Zenodo.
-  <a href="https://doi.org/10.5281/zenodo.18227748">https://doi.org/10.5281/zenodo.18227748</a>
-</p>
-<ul>
-<li>What is stable</li>
-<li>What is evolving</li>
-<li>How the system fits together</li>
-<li>Where to engage safely and productively</li>
-</ul>
-<p>If you are new to RTT‑Inside, start here.</p>
-<hr>
-<h2>What RTT‑Inside Is (Today)</h2>
-<p>RTT‑Inside is a <strong>resonance‑aware execution, validation, observability, and instruction framework</strong>.</p>
-<p>It treats time, structure, and stability as first‑class operational concepts and enforces correctness through deterministic reference implementations, schema‑validated telemetry, and replay‑driven learning.</p>
-<p>Unlike traditional systems where observability is passive, RTT‑Inside is designed so that <strong>telemetry teaches</strong>, <strong>validation enforces alignment</strong>, and <strong>replay builds mastery</strong>.</p>
-<hr>
-<h2>Architectural Snapshot</h2>
-<p>RTT‑Inside is intentionally layered. Each layer has a clear contract and a defined role.</p>
-<h3>Execution Layer</h3>
-<p><strong>Purpose:</strong> Produce deterministic, reference‑aligned behavior.</p>
-<ul>
-<li>Rust reference engine (canonical truth)</li>
-<li>Go mirror engine (operational deployment)</li>
-<li>RTT‑Runner service (scenario execution + emission)</li>
-</ul>
-<p>Key properties:</p>
-<ul>
-<li>Deterministic update rules</li>
-<li>Segment‑aware execution (v2)</li>
-<li>Language‑agnostic behavior guarantees</li>
-</ul>
-<hr>
-<h3>Validation &amp; Conformance Layer</h3>
-<p><strong>Purpose:</strong> Prevent silent drift and enforce alignment.</p>
-<ul>
-<li>JSON Schemas (v1 and v2)</li>
-<li>Reference test vectors</li>
-<li>Node‑based validator CLI (<code>rtt‑validate</code>)</li>
-<li>CI and runtime enforcement</li>
-</ul>
-<p>Key properties:</p>
-<ul>
-<li>Auto‑detects schema version</li>
-<li>Validates numeric correctness, not just structure</li>
-<li>Fails fast on divergence</li>
-</ul>
-<hr>
-<h3>Observability Ingest Layer</h3>
-<p><strong>Purpose:</strong> Capture telemetry without losing meaning.</p>
-<ul>
-<li>Grafana Alloy (logs + metrics ingest)</li>
-<li>Prometheus (metrics)</li>
-<li>Loki (structured session logs)</li>
-</ul>
-<p>Key properties:</p>
-<ul>
-<li>Stable labels (device, scenario, segment, operator)</li>
-<li>Numeric fields promoted for fast queries</li>
-<li>Segment labels treated as first‑class dimensions</li>
-</ul>
-<hr>
-<h3>Analytics &amp; Visualization Layer</h3>
-<p><strong>Purpose:</strong> Turn telemetry into insight and instruction.</p>
-<ul>
-<li>Grafana dashboards:
-<ul>
-<li>Mastery progression</li>
-<li>Segment‑level anomaly heatmaps</li>
-<li>Operational health</li>
-</ul></li>
-<li>QEB‑oriented curriculum views</li>
-</ul>
-<p>Key properties:</p>
-<ul>
-<li>Operator‑aware analytics</li>
-<li>Segment‑scoped views</li>
-<li>Severity‑weighted anomaly visualization</li>
-</ul>
-<hr>
-<h3>Replay &amp; Instruction Layer</h3>
-<p><strong>Purpose:</strong> Enable learning, review, and mastery.</p>
-<ul>
-<li>Replay APIs (session index, segment metadata)</li>
-<li>Server‑Sent Events (time‑accurate streaming)</li>
-<li>Web replay UI (timeline, overlays, controls)</li>
-</ul>
-<p>Key properties:</p>
-<ul>
-<li>Segment‑aware navigation</li>
-<li>Anomaly overlays</li>
-<li>Instructor‑ready review workflows</li>
-</ul>
-<hr>
-<h3>Curriculum &amp; Mastery Layer</h3>
-<p><strong>Purpose:</strong> Formalize skill progression.</p>
-<ul>
-<li>Operator identity (URN‑based)</li>
-<li>Mastery ladder (numeric 0–30)</li>
-<li>Anomaly taxonomy (typed + severity‑graded)</li>
-<li>Promotion algorithm (score, anomaly, complexity aware)</li>
-</ul>
-<p>Key properties:</p>
-<ul>
-<li>Resistant to gaming</li>
-<li>Slows naturally at higher mastery</li>
-<li>Maps anomalies directly to training drills</li>
-</ul>
-<hr>
-<h2>Canon vs Living vs Experimental</h2>
-<p>RTT‑Inside distinguishes between <strong>what is stable</strong> and <strong>what is evolving</strong>.</p>
+# 🧭 TriadicFrameworks — Wiki Index
 
-Category | Meaning | Examples
--- | -- | --
-Canon | Stable, authoritative | Canon Scroll, Codex
-Living | Actively evolving | Education ladder, dashboards
-Experimental | Exploratory | Game previews, domain pilots
+A structured index of the TriadicFrameworks canon, organized by **layer** rather than chronology.  
+This page is intended for orientation, navigation, and stewardship.
 
+---
 
-<p>This distinction is intentional and helps contributors engage responsibly.</p>
-<hr>
-<h2>How to Engage</h2>
-<h3>Readers</h3>
-<ul>
-<li>Start with <strong>Resonance‑Time Theory</strong></li>
-<li>Then read the <strong>Canon Scroll</strong></li>
-<li>Use this page to orient yourself</li>
-</ul>
-<h3>Developers</h3>
-<ul>
-<li>Explore the reference implementations</li>
-<li>Run the validator locally</li>
-<li>Treat schemas as contracts, not suggestions</li>
-</ul>
-<h3>Operators &amp; Educators</h3>
-<ul>
-<li>Use dashboards to observe progression</li>
-<li>Use replay to diagnose and teach</li>
-<li>Treat anomalies as instructional signals</li>
-</ul>
-<h3>Researchers</h3>
-<ul>
-<li>Engage with paradoxes and metaphysics</li>
-<li>Propose extensions through structured experiments</li>
-<li>Preserve alignment with canonical invariants</li>
-</ul>
-<hr>
-<h2>What’s Next (Near Horizon)</h2>
-<p>RTT‑Inside continues to evolve deliberately. Near‑term focus areas include:</p>
-<ul>
-<li>Refinement of mastery promotion models</li>
-<li>Expanded curriculum mappings</li>
-<li>Additional replay overlays and visualizations</li>
-<li>Domain‑specific anomaly extensions</li>
-<li>Improved onboarding and documentation</li>
-</ul>
-<p>Nothing here requires architectural change—only extension.</p>
-<hr>
-<h2>Design Intent</h2>
-<p>RTT‑Inside is built so that:</p>
-<ul>
-<li>Correctness is enforced by infrastructure</li>
-<li>Observability teaches, not just reports</li>
-<li>Replay is a first‑class capability</li>
-<li>Mastery is measurable and explainable</li>
-<li>Extensions do not break alignment</li>
-</ul>
-<p>This is not a monitoring system with training added later.<br>
-It is a <strong>training‑capable system by design</strong>.</p>
-<hr>
-<h2>A Note to Contributors</h2>
-<p>You are encouraged to fork, remix, and extend RTT‑Inside.</p>
-<p>Respect the contracts. Preserve the invariants.<br>
-Everything else is open to exploration.</p>
-<hr>
-<p><em>This page is living. When the system changes meaningfully, this page should change with it.</em></p>
-<hr>
-<p>If you’d like, I can next:</p>
-<ul>
-<li>add <strong>inline links</strong> to existing Wiki pages</li>
-<li>generate a <strong>Mermaid architecture diagram</strong> to pair with this page</li>
-<li>or draft a <strong>short “Start Here” banner</strong> for the Wiki home</li>
-</ul>
-</body></html><!--EndFragment-->
-</body>
-</html>
+## 🏠 Core & Entry Points
+
+- **TriadicFrameworks (Root)**  
+  [https://www.triadicframeworks.org/](https://www.triadicframeworks.org)  
+  *Primary landing surface for the Clarity Canon.*
+
+- **Ideas (In the cooker)**  
+  [https://www.triadicframeworks.org/_ideas/](https://www.triadicframeworks.org/_ideas/)  
+  *Dynamic workshop pool area for canonical concepts.*
+
+- **Nawder OS Stack (NoS)**  
+  [https://www.triadicframeworks.org/NoS](https://www.triadicframeworks.org/NoS)  
+  *Foundational framing for system‑level reasoning.*
+
+---
+
+## 🧠 Canon & Ideas (RTT Core)
+
+- **Resonance‑Time Theory (RTT)**  
+  [https://www.triadicframeworks.org/_ideas/Resonance-Time_Theory.html](https://www.triadicframeworks.org/_ideas/Resonance-Time_Theory.html)  
+  *Primary theoretical foundation.*
+
+- **AI Drift — Gone with RTT‑Inside**  
+  [https://www.triadicframeworks.org/_ideas/AI_Drift_Gone_with_RTT-Inside.html](https://www.triadicframeworks.org/_ideas/AI_Drift_Gone_with_RTT-Inside.html)
+
+- **Big Questions in Science**  
+  [https://www.triadicframeworks.org/_ideas/Big_Questions_In_Science.html](https://www.triadicframeworks.org/_ideas/Big_Questions_In_Science.html)
+
+- **Paradoxes in RTT Canon**  
+  [https://www.triadicframeworks.org/_ideas/Paradoxes_in_Resonance-Time_Theory_canon.html](https://www.triadicframeworks.org/_ideas/Paradoxes_in_Resonance-Time_Theory_canon.html)
+
+- **Goal Status Check**  
+  [https://www.triadicframeworks.org/_ideas/Goal_Status_Check.html](https://www.triadicframeworks.org/_ideas/Goal_Status_Check.html)
+
+- **Paradox Resilience Checker (Round 2)**  
+  [https://www.triadicframeworks.org/_ideas/Paradox_Resilience_Checker_Round2.html](https://www.triadicframeworks.org/_ideas/Paradox_Resilience_Checker_Round2.html)
+
+- **RTT Canon Scroll**  
+  [https://www.triadicframeworks.org/_ideas/The_RTT_Canon_Scroll.html](https://www.triadicframeworks.org/_ideas/The_RTT_Canon_Scroll.html)
+
+- **Codex of the Resonance‑Time Universe**  
+  [https://www.triadicframeworks.org/_ideas/Codex_of_the_Resonance-Time_Universe.html](https://www.triadicframeworks.org/_ideas/Codex_of_the_Resonance-Time_Universe.html)
+
+- **Nawderian Theorem**  
+  [https://www.triadicframeworks.org/_ideas/Nawderian_Theorem.html](https://www.triadicframeworks.org/_ideas/Nawderian_Theorem.html)
+
+---
+
+## 🎮 Games, Design & Creative Extensions
+
+- **Games Preview (Post‑RTT)**  
+  [https://www.triadicframeworks.org/_ideas/Games_Preview_post-RTT.html](https://www.triadicframeworks.org/_ideas/Games_Preview_post-RTT.html)
+
+- **Resonance‑Interwoven Game Design**  
+  [https://www.triadicframeworks.org/_ideas/Resonance-Interwoven_Game_Design_with_RTT.html](https://www.triadicframeworks.org/_ideas/Resonance-Interwoven_Game_Design_with_RTT.html)
+
+---
+
+## 🧱 Substrate Models (Foundational Layer)
+
+- **Dimensional Substrate Structures**  
+  [https://www.triadicframeworks.org/dimensional_substrate_structures](https://www.triadicframeworks.org/dimensional_substrate_structures)
+
+- **Low Dimensional Structures**  
+  [https://www.triadicframeworks.org/Low_Dimensional_Structures](https://www.triadicframeworks.org/Low_Dimensional_Structures)
+
+- **Resonance Substrate Model**  
+  [https://www.triadicframeworks.org/resonance-substrate-model](https://www.triadicframeworks.org/resonance-substrate-model)  
+  
+- **Boson Substrate Model**  
+  [https://www.triadicframeworks.org/boson-substrate-model](https://www.triadicframeworks.org/boson-substrate-model)
+
+- **Quantum Substrate Model**  
+  [https://www.triadicframeworks.org/quantum-substrate-model](https://www.triadicframeworks.org/quantum-substrate-model)
+
+- **Consciousness Substrate Model**  
+  [https://www.triadicframeworks.org/consciousness_substrate_model](https://www.triadicframeworks.org/consciousness_substrate_model)
+
+- **Triadic Coordination Substrate**  
+  [https://www.triadicframeworks.org/triadic_coordination_substrate](https://www.triadicframeworks.org/triadic_coordination_substrate)
+
+- **Validated Spacetime & Regime‑Invariant Dimensional Cores**  
+  [https://www.triadicframeworks.org/spacetime_validation_and_regime_invariant_dimensional_cores](https://www.triadicframeworks.org/spacetime_validation_and_regime_invariant_dimensional_cores)
+
+- **Structural Life‑Regime Profiles**  
+  [https://www.triadicframeworks.org/structural_life_regime_profiles](https://www.triadicframeworks.org/structural_life_regime_profiles)
+
+- **Substrate Mind Science (Index)**  
+  [https://www.triadicframeworks.org/substrate_mind_science](https://www.triadicframeworks.org/substrate_mind_science)
+
+---
+
+## 🛠️ Protocols, APIs & Tooling
+
+- **RTT API**  
+  [https://www.triadicframeworks.org/api/rtt](https://www.triadicframeworks.org/api/rtt)
+
+- **RTT SDK**  
+  [https://www.triadicframeworks.org/rtt-sdk](https://www.triadicframeworks.org/rtt-sdk)
+
+- **TFT 3‑Pack v1.3**  
+  [https://www.triadicframeworks.org/TFT_3Pack_v1.3](https://www.triadicframeworks.org/TFT_3Pack_v1.3)
+
+- **Packages README**  
+  [https://www.triadicframeworks.org/packages](https://www.triadicframeworks.org/packages)
+
+- **Dimensional Substrate Regime Scanning Protocol**  
+  [https://www.triadicframeworks.org/dimensional_substrate_regime_scanning_protocol](https://www.triadicframeworks.org/dimensional_substrate_regime_scanning_protocol)
+
+- **Inverted Star Ontology**  
+  [https://www.triadicframeworks.org/inverted_star_ontology](https://www.triadicframeworks.org/inverted_star_ontology)
+
+---
+
+## 🌱 Domains & Applied Surfaces
+
+- **Inverted Economics**  
+  [https://www.triadicframeworks.org/Inverted_Economics](https://www.triadicframeworks.org/Inverted_Economics)
+
+- **AI Domain**  
+  [https://www.triadicframeworks.org/ai](https://www.triadicframeworks.org/ai)
+
+---
+
+## 📚 Education & Reviews
+
+- **Education**  
+  [https://www.triadicframeworks.org/education/](https://www.triadicframeworks.org/education/)
+
+- **Audio Industry (Reviewed)**  
+  [https://www.triadicframeworks.org/audio_industry_reviewed/](https://www.triadicframeworks.org/audio_industry_reviewed/)
+
+- **Spectrum Standards (Reviewed)**  
+  [https://www.triadicframeworks.org/spectrum_standards_reviewed/](https://www.triadicframeworks.org/spectrum_standards_reviewed/)
+
+---
+
+### 🧭 How to Use This Index
+
+- **Start at the Core** if you’re new  
+- **Dive into Substrates** for foundations  
+- **Use Protocols** to apply and test  
+- **Explore Domains** to see the canon in action  
+
+This index is intentionally **non‑linear**.  
+The canon is meant to be explored structurally, not sequentially.
+
